@@ -16,6 +16,9 @@
 
 ## Overview
 
+**A central challenge in multimodal intelligence is semantic alignment across modalities.** Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms. Visual and audio signals are typically mapped into latent spaces to extract meaning, but these representations often remain implicit and difficult to interpret.
+To bridge this semantic gap at its root, we need an explicit, unified, and interpretable representation. This motivates our proposal:
+
 **Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code.**
 
 - **Vision | Drawing with code 🎨** — Images and videos use `<path>` to draw shapes, `<linearGradient>` to depict light and shadow, and `<animateTransform>` to set objects in motion.
@@ -101,6 +104,13 @@ CodeAudio divides the waveform into short, overlapping windows. It encodes their
 ```xml
 <cosine at="9.536s" gainOffsetDb="-20" bins="50:-9"/>
 ```
+
+## Conclusion
+
+Qwen-SVG goes beyond an attempt to unify vision, language, and audio generation through pure code. It explores a new paradigm for general intelligence: **transforming the multimodal world from implicit, continuous signals into structured code that can be read, edited, composed, and executed.**
+In this framework, the model does more than generate pixels and waveforms: it builds descriptions of the world that can be understood, modified, and executed. By releasing Qwen-SVG, we hope to help multimodal generation progress from **“perceptual realism”** to **“semantic unity”**, and from **“black-box sampling”** to **“controllable creation”**, while further connecting it with reasoning, tool use, and interaction with the environment.
+
+The expressive limits of SVG mean that Qwen-SVG cannot yet capture the full complexity of the real world; it is an initial exploration. Code, however, extends far beyond SVG and can serve as a unified medium connecting perception, reasoning, and action. We see this as a starting point toward a broader goal: **the future of intelligence lies not only in generating the world's appearances, but also in understanding, writing, and running its underlying structures.**
 
 ## Citation
 
