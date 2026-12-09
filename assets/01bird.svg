@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160"><g id="audio-sound" data-language="und"><metadata><audio xmlns="urn:audio-mdct" profile="mdct-r16000-h1024-q9-legacybg" rate="16000" samples="81920" duration="5.12s" noiseGain="0.5" peak="0.99"><g id="mdct-main"><g at="0s" gainDb="-50"><cosine at="0.064s" gainOffsetDb="-4" bins="8:7,0,-8,0,-6,-9 23:-6 29:6,0,-7 39:-6,0,0,-7,0,0,-6"/><cosine at="0.128s" gainOffsetDb="1" bins="7:-5,-7,0,5,0,0,-5,0,0,-5 22:-8 27:-5 44:6 64:5 106:-5"/><cosine at="0.192s" gainOffsetDb="0" bins="7:-5,8,-8,0,-7 18:-6,0,0,-6,0,0,-6,5 29:5,0,5 38:-6 47:5"/><cosine at="0.256s" gainOffsetDb="1" bins="7:5,8,8 21:-5,6 29:-5 37:-5 44:5,5"/><cosine at="0.32s" gainOffsetDb="2" bins="8:-8,-7,0,-6,0,0,-5,0,0,5 25:-5,0,5,-5 35:-5,0,0,-5 52:4 106:5"/><cosine at="0.384s" gainOffsetDb="-2" bins="7:-6,-8,-6,0,-6,-6 21:-6,-6,0,-6 35:-6,-6 52:-6 77:-6"/><cosine at="0.448s" gainOffsetDb="0" bins="7:-5,6,8 13:7 24:5,0,0,-5 32:-5 38:5,0,0,-5 48:6 105:5"/><cosine at="0.512s" gainOffsetDb="1" bins="7:-6,6,0,5,5,5,6,0,6 24:-8,-6 31:-6 44:-5,0,0,6 60:-5"/><cosine at="0.576s" gainOffsetDb="3" bins="8:8,-5,0,-4,-5,4 22:5,0,6,0,0,-5,0,0,-5,5 37:-5,-5 105:4"/><cosine at="0.64s" gainOffsetDb="-4" bins="9:9,0,0,-6 23:6,-7,0,-8 31:-8,0,0,-6,0,-7 46:6"/><cosine at="0.704s" gainOffsetDb="-1" bins="9:-6,0,0,6,7,0,0,6 23:-6,-8,0,0,-5 34:-6,0,0,-6 41:-5,0,-5,5 52:5,0,-5"/><cosine at="0.768s" gainOffsetDb="0" bins="8:6,-7,-6,0,0,5,5,-5 21:7,0,0,9,6 37:-5 44:6 51:5 106:-5"/><cosine at="0.832s" gainOffsetDb="-4" bins="10:-6,7,7,-7,0,0,7,6 24:-9 31:-7 35:-7,0,-6 45:6 106:-7"/><cosine at="0.896s" gainOffsetDb="-3" bins="9:-6 15:6,-6,-6 22:-8,0,-6,7,0,-8,0,7,0,8 43:6,7 65:7 105:-6"/><cosine at="0.96s" gainOffsetDb="2" bins="8:9,0,-5,-6,6,-5,6,-4,0,5 23:4,6,0,5,0,5,0,0,-6 35:-5 39:-5"/></g><g at="1.024s" gainDb="-52"><cosine at="1.024s" gainOffsetDb="-1" bins="9:8,-7 14:6,0,0,-7,0,6,0,0,-7,0,-8 30:-7,0,6 46:6 51:6"/><cosine at="1.088s" gainOffsetDb="2" bins="8:-9,-6,0,-6 16:-5 21:-6,0,0,6,7,6,5,0,0,-6,-5,5,0,0,5 38:-6,0,0,6,0,5,-5 106:5"/><cosine at="1.152s" gainOffsetDb="-1" bins="7:-6,0,0,-8,-8,0,6,0,6,6 25:-8,0,0,-7 38:7,-6,0,-6,0,0,-6"/><cosine at="1.216s" gainOffsetDb="4" bins="8:6,8 16:-4 21:5,5,0,-7 28:4,0,5 41:5 47:-5"/><cosine at="1.28s" gainOffsetDb="-3" bins="8:8 14:8 21:7,8,-6,7,0,7 31:-7 41:8,0,0,-8,0,0,7"/><cosine at="1.344s" gainOffsetDb="-1" bins="7:6,0,0,-7,0,0,7,6 21:8,-7,0,0,-7,0,0,7 37:-6,0,0,-7,0,0,-7,-6"/><cosine at="1.408s" gainOffsetDb="-1" bins="8:-7,9,-7,0,-6,-7,0,7 23:-6,-7,0,0,6 37:6,0,0,-6 45:7,0,-7 60:7"/><cosine at="1.472s" gainOffsetDb="-3" bins="12:-8,-7,0,-8,0,0,-7 23:-7,7,0,0,-8,7 45:7"/><cosine at="1.536s" gainOffsetDb="1" bins="8:8,-6 13:5 22:7,0,6 30:5 38:-7,0,0,-6 52:-5 56:-5 63:6"/><cosine at="1.6s" gainOffsetDb="1" bins="7:6,-7,9,-7,5,0,0,-5,6 21:5,6,0,-5 41:-6 46:-6"/><cosine at="1.664s" gainOffsetDb="-3" bins="10:7,0,-7,-9 21:8,0,-7,7,8,0,-8,0,-8,0,8 46:7 54:7 434:6 453:7,0,-6 461:-7,0,7,0,0,-7 470:-6 497:-6,-6,6,6,0,-7,-7 516:7,6"/><cosine at="1.728s" gainOffsetDb="0" bins="9:-8 14:-6,0,-6,0,-6 24:9,0,0,7 40:6,0,-6 64:-7 431:-5,0,6 442:6,5,0,-5,0,5,0,-5,0,6,6 457:-5 464:-5 477:-5 501:-6,-7,0,6 509:5 512:-6 526:6"/><cosine at="1.792s" gainOffsetDb="1" bins="8:-7,6,0,7,0,-8 18:7 22:-6,0,-7,0,0,-7 41:6 426:-5,0,0,-6,5,0,-6,0,5 438:5,-5,0,7,0,-7,6,0,-6,0,0,-6,0,0,-6 454:5 464:5 470:5 477:-5 493:-5 499:-5 503:7,-6,-5,7,0,-7,6 520:6 526:5 540:-5,5"/><cosine at="1.856s" gainOffsetDb="3" bins="7:-6 11:7 22:-6 39:6,0,5 446:4,0,0,-5 453:5 461:5,5,0,0,-4 476:-4 493:5 500:-4,-5,0,7,9,8,6,0,-6,-6,-4 512:4 518:5,0,0,-5,-4,0,0,4 531:4,4"/><cosine at="1.92s" gainOffsetDb="0" bins="7:-7,6,-6,0,0,7,-7,-6 21:-7,-6 442:6,0,6 448:-6,-5,0,-7,0,-7 457:5 464:-7,0,-5 470:6 478:6 493:5,0,5 500:-5,-7,0,-8,-6,0,-7,8,0,7,6 516:-6,0,0,5,0,0,6 526:-5,0,-5"/><cosine at="1.984s" gainOffsetDb="-1" bins="14:-8 21:-7,0,0,-7,0,0,6 32:6 36:7,6 45:-6 444:-5,0,-6,6,-6 462:-6,0,0,5 470:5,5,5,0,0,-5 497:5,-6 503:-5,8,-8,9,-7,6,-7 516:-5 520:5 527:5 534:6 544:5"/></g><g at="2.048s" gainDb="-53"><cosine at="2.048s" gainOffsetDb="4" bins="7:-6,-7,-6,0,-6 38:6,0,-5 342:5 348:6 426:5 437:-5,0,5,0,5,0,-5,0,0,-7,0,7 452:-5,5 457:-5,0,0,5 464:-8,0,7,-5,0,7,-8,0,0,-7,6,0,0,7,-7 480:6,-5 493:5 503:5 507:-6,0,5 515:-6,0,5,-5,7,0,-6 525:6,-6 532:-7,6,0,-5 539:-5,5,0,-6,7,-5,0,6,-5,0,5"/><cosine at="2.112s" gainOffsetDb="1" bins="7:-6 12:8 22:8,0,7 31:6,0,0,-6 42:6 46:6 431:-5 437:6,5,0,-6,-5 446:5,6,7,0,-5,-5 457:5,0,0,-5,0,0,6 469:-5,-7 477:5 492:5 505:5,0,0,-5 521:5"/><cosine at="2.176s" gainOffsetDb="2" bins="9:8 13:-6,-7 22:7 31:-6 37:7 440:-5 449:6 459:5,0,5,5 471:-6,0,-6 478:6,7,7,5 491:5,0,5 497:-5,-6,-6,-7,-7,-7,-8,-8,-8,-8,-7,-7,-6 514:6,6,6,6,6 526:-5,0,-6,-6,-7,-8,-8,-8,-7,-7,-6"/><cosine at="2.24s" gainOffsetDb="5" bins="9:-6,0,0,6 24:-6 408:5 417:5 437:6,0,0,-5,0,-6,6,-6,8,-7,8,-5 454:6 458:-5,0,-5,0,5,0,7,0,5,-6,0,-6,6,-5,7 475:4,-6,6,-7,7,-5 486:-5 490:-5,7,-6,6,-5 500:-5,0,5,0,5,0,0,-5 512:-5,0,-6,8,-5,5,-6,0,-7,0,0,5,0,0,5,-6 529:-7,8,-7,9,-5 538:4 546:-5,6,-7,8,-7,6,-6,6 560:5,-5,0,-5,4"/><cosine at="2.304s" gainOffsetDb="4" bins="8:7 13:-7,-7 436:-6,0,0,-5,0,-5,0,0,-7,0,5,-7,0,5 454:-5,0,6,-5,0,0,-5,6,0,0,6,-6 469:6,-5,5,5,0,5,0,5,0,0,5 488:-6,5,-5,0,6,-6 501:6,-6,0,6,-7,5 514:-7,7,5,-7,7,0,0,5,-6,6,-5,0,9,-7 530:-8,8,0,-8,6 545:-6,0,0,-5"/><cosine at="2.368s" gainOffsetDb="0" bins="8:6,0,-6,-8,-6 17:-6 22:-7,0,7 44:-6 49:6 503:-5 526:-5"/><cosine at="2.432s" gainOffsetDb="-1" bins="9:-8,0,0,8,-6,-7 19:6,0,0,-7 35:7,0,0,-8 42:-8,0,-7,0,7 56:6 445:6"/><cosine at="2.496s" gainOffsetDb="0" bins="9:-7 13:-8,0,0,7 22:-6 26:8 35:7 41:6,0,-6,-6,0,0,-6 443:5"/><cosine at="2.56s" gainOffsetDb="-1" bins="8:7,8,0,-7,-6,8,0,0,-7,7 22:-6 29:7 38:-6 46:8 54:7 66:6 455:-5"/><cosine at="2.624s" gainOffsetDb="1" bins="8:6,-9 13:8 27:6 34:-6 43:-7,0,0,-6"/><cosine at="2.688s" gainOffsetDb="-2" bins="7:7 13:7,0,0,8,0,7,0,0,-7,0,0,-7 28:8,0,-7 38:-8 44:7,0,0,-6"/><cosine at="2.752s" gainOffsetDb="0" bins="8:-9,7,0,6,0,7,0,0,-7,-6 22:7 26:-6 30:7 38:6,0,0,6,0,-6,0,-6,0,6"/><cosine at="2.816s" gainOffsetDb="1" bins="7:-6 13:6,0,0,6 22:8,0,8,0,0,6 31:7,0,6,0,6 41:-7,0,0,8"/><cosine at="2.88s" gainOffsetDb="0" bins="8:8 13:6,0,0,7 22:7,0,7 31:-8,0,7,6,7,0,6 41:-6,-6,0,7 61:-6"/><cosine at="2.944s" gainOffsetDb="0" bins="11:8 15:-6,0,6,0,-6,0,7,7,0,-9,0,-7 31:7,0,6 43:7,7,0,0,-6 52:6 106:7"/><cosine at="3.008s" gainOffsetDb="-2" bins="10:7,0,7,7,0,0,7,-7 21:9 31:-8 35:-7 41:7,0,7,8"/></g><g at="3.072s" gainDb="-52"><cosine at="3.072s" gainOffsetDb="-3" bins="13:7,8,0,-8 20:-6 24:8 30:-7 35:-6 43:6"/><cosine at="3.136s" gainOffsetDb="0" bins="7:-5,0,-8 14:7,0,7,0,-6 22:-8 36:-6,0,-6,0,0,-5"/><cosine at="3.2s" gainOffsetDb="3" bins="8:8,-6 13:5,5,0,-5 22:-6,0,-7 33:-5,0,0,-5 41:5,0,0,-6 52:-5"/><cosine at="3.264s" gainOffsetDb="0" bins="8:-6 12:8,0,0,6 21:-7 27:-6 41:6,0,0,-7"/><cosine at="3.328s" gainOffsetDb="-2" bins="8:-9,0,0,-7,0,0,7,0,-6,-7 21:-8,0,0,7,-8,0,0,6,0,-6,0,-6,-7,0,7 40:-6 52:-7"/><cosine at="3.392s" gainOffsetDb="2" bins="11:-5,0,0,7,0,6 24:-9 36:5,-6 41:-5 53:-5 106:5"/><cosine at="3.456s" gainOffsetDb="1" bins="8:8,0,0,-7,0,0,6 21:-5,7 26:5 46:-5 106:5"/><cosine at="3.52s" gainOffsetDb="-2" bins="7:8,0,0,8,-7,7,-6 22:7 30:7 37:7,7,-7 54:6 428:-6"/><cosine at="3.584s" gainOffsetDb="-2" bins="8:-8,-7,0,-8,0,0,8,0,0,-8,0,-7 25:7,0,6 43:-6,7,0,0,7 66:-6"/><cosine at="3.648s" gainOffsetDb="2" bins="9:-6,-6 16:-6,0,-5 22:-7,0,9 35:-5 42:5"/><cosine at="3.712s" gainOffsetDb="1" bins="9:6,6,-8,0,5 17:-6 22:-6,0,-6,0,0,-5,0,0,5 38:-7 44:5"/><cosine at="3.776s" gainOffsetDb="0" bins="8:7 12:-7,-8 22:7,0,8,6,0,0,-6,0,0,6 43:6,0,0,7 51:-6"/><cosine at="3.84s" gainOffsetDb="-2" bins="8:-8 13:-8,6 23:6,7,-8 29:7 36:6 44:-8 61:-6"/><cosine at="3.904s" gainOffsetDb="-2" bins="7:-7,0,7,6,0,0,-7 17:6 22:7,0,-9,6,0,0,7 41:7,0,0,-7,0,0,-6 106:6"/><cosine at="3.968s" gainOffsetDb="-3" bins="9:8,0,0,7,-9,0,-8,7 22:7,0,8 30:-7,8,0,0,7,-7 44:-8"/><cosine at="4.032s" gainOffsetDb="0" bins="8:6,-6,6,0,-9,0,0,-6,0,7,0,7,0,0,-7 24:-8 37:-7 46:6 449:-5 464:-5"/></g><g at="4.096s" gainDb="-53"><cosine at="4.096s" gainOffsetDb="4" bins="9:-5,0,0,8,-6,0,6,0,-5 22:-7,0,5,5 42:5 431:4 437:-5 443:5,0,0,-5,-5,-5 452:5,4,5 465:-5 478:-5,-5 504:5,0,0,5,0,0,-5 520:-5 526:4,4 532:-4 540:4"/><cosine at="4.16s" gainOffsetDb="-2" bins="8:-8,0,0,-7,7,0,7 25:-8 36:7 43:8 48:-7 426:6,0,0,6,0,6 439:-7 444:-7 448:6 462:-6 479:6,0,0,6 495:-6 502:8,0,8,7,6,7,0,8,6 512:7 520:-6,-6 542:-6"/><cosine at="4.224s" gainOffsetDb="2" bins="7:-7,0,7,6,0,0,-8,0,-7,0,-6 24:-8,0,6 424:5,0,0,-5,0,0,6,0,5,-5,0,-5,5,0,0,-5 443:6,0,0,-6,0,-6,6,0,0,-5 459:-5 464:5 477:5,0,0,-6 501:6,0,0,-6 508:5,0,0,-5 514:6,0,0,-5,0,0,5 526:5"/><cosine at="4.288s" gainOffsetDb="4" bins="8:5 14:-5 22:5 38:6 427:-5,0,0,-5,0,0,-6,0,0,-5 442:-5,0,0,-6,0,0,-7,0,0,-6,0,0,-6,0,0,-5 462:-5,0,5,-4 472:5 476:-5,0,0,-5 490:-5,0,0,-5 500:-6,0,6,-7,0,7,-8,0,6,-8 512:-7,0,-5,-6,5,-5,-6,5,-7,-5,4,-6,0,0,-7 529:-5,0,0,-5"/><cosine at="4.352s" gainOffsetDb="2" bins="8:7,-8 13:-7 22:8,0,8,0,6 31:6 37:-7 44:-7 375:-5 425:5 430:-5 440:5 445:-6,0,5,0,-5 462:5 479:-5 493:5,0,-5,0,5,0,-5,0,0,-6,-5,8,5,-7,0,8 510:-7 512:7,-7,0,8,6,-8,0,6,0,-7,0,6,0,-5,7,5 528:-6,0,6,0,-5"/><cosine at="4.416s" gainOffsetDb="0" bins="8:-6,7,0,-7,-6,0,0,-7,7 22:7,0,-8,0,-6 38:6 427:-6 432:6 445:-7 452:-5,-5 458:6 463:-7 472:6 491:5,0,0,-5 499:6,0,-6,-6,0,6,0,0,6,0,-7,-6 512:7,6,0,-8,-8,0,0,6,7,5,-6,-7,0,0,7,6 530:-5,0,0,6"/><cosine at="4.48s" gainOffsetDb="0" bins="8:-9,0,0,-8,0,-8 24:-7 41:-7 445:-6,0,0,7,6 457:-6,0,5,0,0,-7,-6 477:5 490:-5,0,0,5 500:-7,0,0,6,7,0,-6,-6,-5,5,7 514:-8,0,5,0,5,-6,-7,0,0,6,0,0,-6"/><cosine at="4.544s" gainOffsetDb="2" bins="8:6,-6,0,-5,0,0,-8 21:7 35:-6 44:6 441:5 445:-5,0,-6 451:6 458:5 462:-5,-6 479:5 490:5,0,6 496:-5,0,0,5,5,0,0,-6,-7,0,0,5,8,5 512:-6 516:5,6,0,0,-5,-6 525:5"/><cosine at="4.608s" gainOffsetDb="-1" bins="8:8,7 16:-7 22:-7 431:6 436:6 442:-6,0,-6 450:7,6 458:-6 462:6,0,8 476:6 494:-7 498:6,0,6,0,-7,-8,-6,-7,7,0,9,8 513:-7,0,0,7,7,6,7,0,-6,-7,-7 527:6 531:-6"/><cosine at="4.672s" gainOffsetDb="-1" bins="9:8,7,-8 17:7 22:-8,0,-7 443:-6,0,0,7,0,7,0,0,-6 465:6 469:-6 478:-6 497:-5 501:6,0,0,6,-7,0,-8 511:7 512:6,0,0,-8,0,-7,-6,6,0,8,6,0,0,-6,0,-6"/><cosine at="4.736s" gainOffsetDb="-1" bins="8:-7,-8 14:-7 21:-6,-7,0,7,0,0,-8 36:7 426:-5 462:5 504:-5"/><cosine at="4.8s" gainOffsetDb="-2" bins="8:7,8 13:8,-9,0,0,7,7,0,0,-8,0,0,7,0,0,7"/><cosine at="4.864s" gainOffsetDb="-2" bins="8:6,7 16:8 24:-8 34:-7 41:-7,0,0,8"/><cosine at="4.928s" gainOffsetDb="-2" bins="9:-9 14:-8,0,-8 20:6,0,7 31:-6 44:7,0,-7"/><cosine at="4.992s" gainOffsetDb="0" bins="11:6,0,8,-6 24:8 31:8,0,0,-6,6 46:6 63:6"/><cosine at="5.056s" gainOffsetDb="-3" bins="9:7 13:7,0,0,-7 24:-9,0,0,7 35:7 43:8 63:-7"/></g></g><g id="stochastic-background"><band lo="0" hi="19" knots="0s:-79 0.064s:-70 0.128s:-67 0.384s:-72 0.64s:-67 0.96s:-71 1.28s:-68 1.344s:-71 1.728s:-66 1.92s:-69 2.176s:-66 2.56s:-72 2.944s:-68 3.2s:-73 3.456s:-67 3.968s:-67 4.032s:-70 4.352s:-65 4.416s:-70 4.544s:-66 4.608s:-70 4.992s:-68 5.056s:-70 5.12s:-79"/><band lo="19" hi="38" knots="0s:-80 0.064s:-69 0.128s:-66 0.448s:-65 1.28s:-69 1.408s:-66 1.792s:-69 2.048s:-65 2.432s:-68 2.816s:-66 2.944s:-70 3.264s:-66 3.712s:-69 3.84s:-66 3.904s:-69 4.288s:-64 4.352s:-70 4.416s:-66 4.928s:-69 4.992s:-66 5.12s:-76"/><band lo="38" hi="64" knots="0s:-82 0.064s:-68 0.32s:-71 0.384s:-67 1.664s:-70 2.304s:-65 2.432s:-70 2.496s:-67 3.52s:-70 3.584s:-66 4.032s:-70 4.096s:-67 4.864s:-67 4.928s:-71 5.056s:-70 5.12s:-77"/><band lo="64" hi="102" knots="0s:-85 0.064s:-72 0.192s:-70 0.256s:-73 0.576s:-70 1.344s:-74 1.408s:-71 2.368s:-74 2.752s:-70 3.136s:-73 4.608s:-72 4.864s:-76 4.928s:-73 5.056s:-76 5.12s:-84"/><band lo="102" hi="154" knots="0s:-92 0.064s:-77 0.128s:-73 0.768s:-72 0.896s:-75 1.472s:-72 1.536s:-75 1.856s:-71 3.456s:-76 3.52s:-72 4.608s:-72 5.056s:-75 5.12s:-85"/><band lo="154" hi="230" knots="0s:-92 0.064s:-77 0.192s:-76 4.992s:-75 5.056s:-76 5.12s:-88"/><band lo="230" hi="320" knots="0s:-95 0.064s:-78 1.856s:-81 2.048s:-75 2.112s:-80 2.24s:-75 2.432s:-82 3.328s:-78 3.968s:-81 4.672s:-76 4.736s:-80 5.056s:-81 5.12s:-93"/><band lo="320" hi="448" knots="0s:-93 0.064s:-80 0.384s:-78 1.6s:-80 1.664s:-72 1.984s:-73 2.048s:-69 2.112s:-72 2.24s:-68 2.368s:-76 2.88s:-81 3.392s:-81 3.584s:-74 3.648s:-78 3.904s:-79 4.096s:-72 4.352s:-70 4.672s:-72 4.8s:-79 5.056s:-82 5.12s:-92"/><band lo="448" hi="602" knots="0s:-95 0.064s:-80 0.128s:-79 1.536s:-80 1.6s:-79 1.664s:-72 2.048s:-68 2.112s:-71 2.24s:-67 2.432s:-77 2.816s:-81 3.968s:-79 4.096s:-71 4.672s:-71 4.8s:-78 5.056s:-80 5.12s:-92"/><band lo="602" hi="794" knots="0s:-100 0.064s:-89 0.256s:-87 0.32s:-91 1.344s:-88 1.536s:-92 1.664s:-86 1.728s:-90 2.112s:-89 2.24s:-81 2.304s:-88 2.56s:-92 3.008s:-92 3.136s:-87 3.264s:-92 3.584s:-88 3.968s:-91 4.48s:-88 5.056s:-90 5.12s:-100"/><band lo="794" hi="1024" knots="0s:-100 0.064s:-90 0.128s:-88 3.136s:-87 3.328s:-90 3.712s:-85 3.776s:-89 4.992s:-87 5.056s:-89 5.12s:-100"/></g></audio></metadata></g><g id="standalone-audio-control" role="button" tabindex="0" style="cursor:pointer">
+  <rect x="0" y="0" width="600" height="160" rx="14" fill="#171c31"/>
+  <rect x="27" y="30" width="43" height="43" rx="21.5" fill="#a8b7fd"/>
+  <path d="M44 42 L56 51.5 L44 61 Z" fill="#171c31"/>
+  <text x="86" y="55" font-family="system-ui,sans-serif" font-weight="650" font-size="23" fill="#f2f4ff">林间鸟鸣</text>
+  <text id="standalone-audio-status" x="86" y="85" font-family="system-ui,sans-serif" font-size="15" fill="#a8b7d7">播放音频</text>
+  <rect x="54" y="121" width="492" height="4" rx="2" fill="#3b4362"/>
+  <rect id="standalone-audio-progress" x="54" y="121" width="0" height="4" rx="2" fill="#a8b7fd"/>
+</g>
+<script><![CDATA[
+(()=>{ "use strict";
+const SVG_NS = "http://www.w3.org/2000/svg";
+const AUDIO_NS = "urn:audio-mdct";
+const HOPS = new Set([128,192,256,384,512,576,768,1024,1152,1536]);
+  function parseSvg(source) {
+    if (typeof source !== "string" || source.length > 2_000_000) {
+      throw new Error("Invalid SVG source");
+    }
+    const markup = source.replace(/<!\[CDATA\[[\s\S]*?\]\]>|<!--[\s\S]*?-->/g, "");
+    if (/<!DOCTYPE|<!ENTITY/i.test(markup)) throw new Error("SVG external declarations are unavailable");
+    const doc = new DOMParser().parseFromString(source, "image/svg+xml");
+    const root = doc.documentElement;
+    if (root?.namespaceURI !== SVG_NS || root.localName !== "svg" || doc.querySelector("parsererror")) {
+      throw new Error("Malformed SVG");
+    }
+    return root;
+  }
+
+
+  function audioElement(source) {
+    const root = parseSvg(source);
+    const tracks = root.getElementsByTagNameNS(AUDIO_NS, "audio");
+    if (tracks.length !== 1) throw new Error("Expected a single AudioSVG track");
+    return tracks[0];
+  }
+
+  function integer(value, min, max) {
+    const n = Number(value);
+    if (value === null || !/^-?(?:0|[1-9]\d*)$/.test(value) || !Number.isSafeInteger(n) || n < min || n > max) {
+      throw new Error("AudioSVG integer parameter out of range");
+    }
+    return n;
+  }
+
+  function readAudioParameters(source) {
+    const track = audioElement(source);
+    const rate = integer(track.getAttribute("rate"), 16000, 24000);
+    const length = integer(track.getAttribute("samples"), 1, 1_440_000);
+    const seconds = track.getAttribute("duration") || "";
+    const profile = track.getAttribute("profile") || "";
+    const hop = Number(/^mdct-r(?:16000|24000)-h(\d+)-q9-legacybg$/.exec(profile)?.[1]);
+    const noiseGain = Number(track.getAttribute("noiseGain"));
+    const peakLimit = Number(track.getAttribute("peak"));
+    if (![16000, 24000].includes(rate) || !HOPS.has(hop) || !profile.startsWith(`mdct-r${rate}-`) ||
+        !/^(?:0|[1-9]\d*)(?:\.\d+)?s$/.test(seconds) ||
+        Math.abs(parseFloat(seconds) * rate - length) > 0.002 ||
+        !track.hasAttribute("noiseGain") || !Number.isFinite(noiseGain) || noiseGain < 0 || noiseGain > 2 ||
+        !track.hasAttribute("peak") || ![0, 0.99].includes(peakLimit)) {
+      throw new Error("Unsupported AudioSVG profile");
+    }
+    const frameCount = Math.ceil(length / hop) + 1;
+    const bins = new Int32Array(frameCount * hop);
+    const gains = new Int32Array(frameCount);
+    const main = track.children[0];
+    const background = track.children[1];
+    const layer = (node, id) => node?.namespaceURI === AUDIO_NS && node.localName === "g" && node.id === id;
+    if (track.children.length !== 2 || !layer(main, "mdct-main") || !layer(background, "stochastic-background")) {
+      throw new Error("Invalid AudioSVG layers");
+    }
+
+    function frame(value) {
+      if (!/^(?:0|[1-9]\d*)(?:\.\d{1,7})?s$/.test(value || "")) throw new Error("Invalid AudioSVG timestamp");
+      const [whole, fraction = ""] = value.slice(0, -1).split(".");
+      const divisor = 10n ** BigInt(fraction.length);
+      const numerator = (BigInt(whole) * divisor + BigInt(fraction || "0")) * BigInt(rate);
+      const step = divisor * BigInt(hop);
+      const result = numerator / step;
+      if (numerator % step || result >= BigInt(frameCount)) throw new Error("AudioSVG timestamp outside its hop grid");
+      return Number(result);
+    }
+
+    let priorStart = -1;
+    let priorFrame = -1;
+    const binEdges = [hop / 16, hop / 4, hop / 2, hop];
+    for (const segment of main.children) {
+      const start = frame(segment.getAttribute("at"));
+      const base = integer(segment.getAttribute("gainDb"), -200, 60);
+      if (segment.localName !== "g" || segment.namespaceURI !== AUDIO_NS || start % 16 || start <= priorStart) {
+        throw new Error("Invalid AudioSVG segment");
+      }
+      priorStart = start;
+      for (const row of segment.children) {
+        const t = frame(row.getAttribute("at"));
+        const gain = base + integer(row.getAttribute("gainOffsetDb"), -260, 260);
+        if (row.localName !== "cosine" || row.namespaceURI !== AUDIO_NS || t < start || t >= start + 16 ||
+            t <= priorFrame || gain < -200 || gain > 60) {
+          throw new Error("Invalid AudioSVG cosine row");
+        }
+        priorFrame = t;
+        gains[t] = gain;
+        let nextBin = 0;
+        for (const chunk of (row.getAttribute("bins") || "").split(" ")) {
+          if (!/^\d+:-?\d+(?:,-?\d+)*$/.test(chunk)) throw new Error("Invalid AudioSVG bin run");
+          const [index, encoded] = chunk.split(":");
+          const first = integer(index, nextBin, hop - 1);
+          const values = encoded.split(",");
+          nextBin = first + values.length;
+          if (values.length > 16 || nextBin > binEdges.find(edge => edge > first)) {
+            throw new Error("Invalid AudioSVG bin span");
+          }
+          values.forEach((value, offset) => { bins[t * hop + first + offset] = integer(value, -9, 9); });
+        }
+      }
+    }
+
+    const edges = [0, 150, 300, 500, 800, 1200, 1800, 2500, 3500, 4700, 6200, rate / 2]
+      .map(hz => Math.max(0, Math.min(hop, Math.ceil(hz * 2 * hop / rate - 0.5))));
+    if (background.children.length !== edges.length - 1) throw new Error("AudioSVG band count differs from its profile");
+    const noise = [...background.children].map((band, index) => {
+      if (band.localName !== "band" || band.namespaceURI !== AUDIO_NS ||
+          integer(band.getAttribute("lo"), 0, hop) !== edges[index] ||
+          integer(band.getAttribute("hi"), 0, hop) !== edges[index + 1]) {
+        throw new Error("Invalid AudioSVG band");
+      }
+      const knots = (band.getAttribute("knots") || "").split(" ").map(pair => {
+        const [at, gain, extra] = pair.split(":");
+        if (extra !== undefined) throw new Error("Invalid AudioSVG band knot");
+        return [frame(at), integer(gain ?? null, -120, 10)];
+      });
+      if (knots[0][0] !== 0 || knots.at(-1)[0] !== frameCount - 1 ||
+          knots.some(([at], i) => i > 0 && at <= knots[i - 1][0])) {
+        throw new Error("AudioSVG band knots do not span the track");
+      }
+      let k = 0;
+      return Float64Array.from({length: frameCount}, (_, t) => {
+        while (k < knots.length - 2 && t > knots[k + 1][0]) k++;
+        const [start, low] = knots[k];
+        const [end, high] = knots[k + 1];
+        return low + (high - low) * (t - start) / (end - start);
+      });
+    });
+    return {rate, length, hop, frameCount, bins, gains, edges, noise, noiseGain, peakLimit};
+  }
+
+  function synthesizeAudio(source) {
+    const {rate, length, hop, frameCount, bins, gains, edges, noise, noiseGain, peakLimit} = readAudioParameters(source);
+    const width = 2 * hop;
+    const window = Float64Array.from({length: width}, (_, j) => Math.sin(Math.PI * (j + 0.5) / width));
+    const bases = Array.from({length: hop}, (_, k) => {
+      const omega = Math.PI * (k + 0.5) / hop;
+      const step = 2 * Math.cos(omega);
+      let current = Math.cos(omega * (0.5 + hop / 2));
+      let next = Math.cos(omega * (1.5 + hop / 2));
+      return Float64Array.from(window, tap => {
+        const value = current * tap;
+        const later = step * next - current;
+        current = next;
+        next = later;
+        return value;
+      });
+    });
+
+    const mix = new Float32Array(length + 3 * hop);
+    const amplitudes = new Float64Array(hop);
+    let seed = 73421;
+    for (let t = 0; t < frameCount; t++) {
+      const offset = t * hop;
+      const scale = Math.pow(10, gains[t] / 20);
+      for (let k = 0; k < hop; k++) {
+        const q = bins[offset + k];
+        amplitudes[k] = Math.sign(q) * scale * Math.pow(Math.abs(q) / 9, 2);
+      }
+      for (let b = 0; b < noise.length; b++) {
+        const gain = noise[b][t];
+        const amplitude = gain <= -100 ? 0 : noiseGain * Math.pow(10, gain / 20) * Math.sqrt(3);
+        for (let k = edges[b]; k < edges[b + 1]; k++) {
+          if (bins[offset + k]) continue;
+          seed ^= seed << 13;
+          seed ^= seed >>> 17;
+          seed ^= seed << 5;
+          amplitudes[k] = amplitude * ((seed >>> 0) / 2147483648 - 1);
+        }
+      }
+      for (let k = 0; k < hop; k++) {
+        const amplitude = amplitudes[k];
+        if (!amplitude) continue;
+        const basis = bases[k];
+        for (let j = 0; j < width; j++) mix[offset + j] = Math.fround(mix[offset + j] + amplitude * basis[j]);
+      }
+    }
+    const samples = mix.slice(hop, hop + length);
+    let peak = 0;
+    for (const sample of samples) peak = Math.max(peak, Math.abs(sample));
+    if (!Number.isFinite(peak)) throw new Error("AudioSVG synthesis produced invalid samples");
+    if (peakLimit && peak > peakLimit) {
+      for (let i = 0; i < length; i++) samples[i] = Math.fround(samples[i] * (peakLimit / peak));
+    }
+    return {samples, rate, duration: length / rate};
+  }
+
+
+
+window.addEventListener("load", () => {
+  const svg = document.documentElement;
+  const visual = false;
+  const root = document.querySelector("#standalone-audio-control");
+  const note = document.querySelector("#standalone-audio-status");
+  const fill = document.querySelector("#standalone-audio-progress");
+  const input = visual ? document.getElementById("av-export-audio").textContent
+    : new XMLSerializer().serializeToString(svg);
+  const decoded = synthesizeAudio(input);
+  const animations = visual ? document.getAnimations() : [];
+  svg.style.display = "block";
+  svg.style.width = "100vw";
+  svg.style.height = "100vh";
+  if (visual) {
+    svg.pauseAnimations?.();
+    for (const animation of animations) animation.pause();
+  }
+  let context, buffer, source, start = performance.now(), audioStart = 0, position = 0, raf;
+  let starting = false;
+  function sample(time) {
+    position = Math.max(0, Math.min(time, decoded.duration));
+    if (visual) {
+      svg.setCurrentTime?.(position);
+      for (const animation of animations) animation.currentTime = position * 1000;
+    }
+    if (fill) fill.setAttribute("width", 492 * position / decoded.duration);
+    svg.dataset.playbackTime = position.toFixed(3);
+  }
+  function status(name, text) {
+    svg.dataset.audioState = name;
+    if (note) note.textContent = text;
+    if (root) root.setAttribute("aria-label", text);
+  }
+  function tick(now) {
+    const time = source ? context.currentTime - audioStart : (now - start) / 1000;
+    sample(time);
+    if (time < decoded.duration) raf = requestAnimationFrame(tick);
+    else if (visual) svg.dataset.visualState = "ended";
+  }
+  async function play(automatic = false) {
+    if (starting || source) return;
+    starting = true;
+    let timeout;
+    try {
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      context ||= new AudioContextClass();
+      if (context.state !== "running") {
+        await Promise.race([context.resume(), new Promise((_, reject) => {
+          timeout = setTimeout(() => reject(new Error("Autoplay unavailable")), 700);
+        })]);
+      }
+      if (context.state !== "running") throw new Error("Audio not started");
+      if (!buffer) {
+        buffer = context.createBuffer(1, decoded.samples.length, decoded.rate);
+        buffer.copyToChannel(decoded.samples, 0);
+      }
+      const offset = 0;
+      source = context.createBufferSource();
+      source.buffer = buffer;
+      source.connect(context.destination);
+      source.onended = () => {
+        source = null;
+        cancelAnimationFrame(raf);
+        sample(decoded.duration);
+        status("ended", "重播音频");
+        if (visual) svg.dataset.visualState = "ended";
+      };
+      audioStart = context.currentTime - offset;
+      source.start(0, offset);
+      status("playing", "音频播放中");
+      if (visual) svg.dataset.visualState = "playing";
+      cancelAnimationFrame(raf);
+      sample(offset);
+      raf = requestAnimationFrame(tick);
+    } catch {
+      status(automatic ? "autoplay-blocked" : "unavailable", "播放音频");
+    } finally {
+      clearTimeout(timeout);
+      starting = false;
+    }
+  }
+  const target = root || svg;
+  target.addEventListener("click", () => void play());
+  target.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      void play();
+    }
+  });
+  if (visual) {
+    svg.setAttribute("tabindex", "0");
+    svg.dataset.visualState = "playing";
+    start = performance.now();
+    sample(0);
+    raf = requestAnimationFrame(tick);
+  }
+  status("starting", "正在启动音频");
+  void play(true);
+});
+
+})();
+]]></script>
+</svg>

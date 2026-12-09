@@ -1,169 +1,121 @@
-# Qwen-SVG：以纯代码表示统一生成视觉、语言与音频
+<p align="center">
+  <img src="assets/banner_zh.webp" alt="Qwen-SVG，视觉、语言与音频的统一代码生成">
+</p>
 
-[![Read in English](assets/lang-en.svg)](README.md)
 
-Zekai Zhang, Yanran Zhang, Shengming Yin, Xiao Xu, Kun Yan, Bo Zheng, Chenfei Wu
+<p align="center">
+  📖 <a href="README.zh-CN.md">中文</a> &nbsp;|&nbsp;
+  🌐 <a href="README.md">英文</a>
+</p>
 
-![Qwen-SVG，视觉、语言与音频的统一代码生成](assets/qwen-svg-banner.jpg)
+<p align="center">
+  🏠 <a href="HOMEPAGE_URL">主页</a> &nbsp;|&nbsp;
+  📝 <a href="BLOG_URL">博客</a> &nbsp;|&nbsp;
+  📄 <a href="PAPER_URL">论文</a>
+</p>
 
-## 摘要
+## 概要
 
-语言用词句表达意义，图像和视频用像素记录外观与运动，音频用波形记录振幅随时间的变化。Qwen-SVG 将这些模态写入同一份代码文档。CodeLanguage 通过字符排版或字形轮廓呈现多语种文字。CodeImage 用路径和渐变描述物体，CodeVideo 定义物体如何运动。CodeAudio 用量化的余弦系数、增益和频带能量表示语音、音效与音乐。浏览器渲染画面，JavaScript 解码器重建音频波形。在这一表示下，不同的多模态生成任务都可以表述为同一个代码生成问题。
+**Qwen-SVG 以纯代码表征，实现视觉、语言与音频的统一生成。**
 
-[观看音画演示（含声音）](assets/tea-dialogue.mp4) · [统一多模态代码表示](#统一多模态代码表示) · [统一多模态代码生成](#统一多模态代码生成)
+- **视觉｜以码绘形🎨**：以 `<path>` 绘制形状、`<linearGradient>` 刻画光影、`<animateTransform>` 驱动运动，支持图像和视频生成。
+- **语言｜以码书文✍️**：以 `<text>` 排版多语种文字，以 `<path>` 勾勒艺术字形，兼顾标准排版与书法表达。
+- **音频｜以码传声🎵**：以 `<cosine>` 量化余弦系数，以 `<band>` 表征低幅噪声，经 JavaScript 解码重建语音、音效和音乐。
 
-<details>
-<summary>展开图 1 · 九项生成任务总览</summary>
+## 一份代码，“写”出多种模态
 
-![论文总览图，按任务展示输入、生成的代码片段、渲染画面和音频波形](assets/figures/overview.png)
 
-**图 1.** 英文诗与中文书法展示了字符串排版和字形轮廓两种文字表示。吉他案例并列呈现输入照片与代码渲染的图像，蝴蝶案例展示参考视频与重绘后的振翅轨迹。在喝茶动画中，举杯动作与说话声来自同一份代码文档。[查看原尺寸图](assets/figures/overview.png)
+<p align="center">
+  <img src="assets/tea-scene.gif" alt="Qwen-SVG，左侧显示生成代码，右侧依次呈现角色动作、中文字幕与重建的语音波形。">
+</p>
 
-</details>
+在喝茶对白中，**CodeImage 写形态，CodeVideo 写动作，CodeLanguage 写字幕，CodeAudio 写声音**：
+哆啦 A 梦与茶杯的外观由 CodeImage 描绘，举杯的动作由 CodeVideo 驱动，对白字幕由 CodeLanguage 呈现，角色语音由 CodeAudio 表征。
+四类代码写入同一份SVG文件，经浏览器渲染与 JavaScript 音频解码，共同呈现完整的音画场景。
+点击查看[渲染好的有声视频（MP4）](assets/01doreamen.mp4) ，或者点击查看[有声视频源码（SVG）](assets/01doreameng.svg) ，下载到本地使用浏览器打开。（注意：由于部分浏览器对自动播放声音的限制，可能需要点击屏幕才能播放声音）
 
-## 统一多模态代码表示
 
-| 模态 | 常规表示 | 代码表示 | 代码描述的内容 |
-| --- | --- | --- | --- |
-| 语言 | NaturalLanguage | CodeLanguage | Unicode 字符及其版式，或单字的轮廓 |
-| 图像 | PixelImage | CodeImage | 物体的矢量路径、填充与渐变 |
-| 视频 | PixelVideo | CodeVideo | 场景元素的运动，以及何时出现或消失 |
-| 音频 | WaveAudio | CodeAudio | 合成波形所需的频率系数、增益与频带能量 |
+## 视觉｜以码绘形
 
-### 一份文档中的喝茶动画
+### CodeImage · 以路径绘形，以渐变赋色
 
-![左侧逐行显示代码，右侧三个面板从上到下呈现哆啦 A 梦举杯的画面、中文字幕和语音波形。](assets/tea-scene.gif)
+CodeImage 以 `<path>` 和基本图形构建物体，以 `<linearGradient>` 等渐变描述光影与材质，并通过 `<g>` 按物体或部件组织代码。基于此，图像不仅能被渲染，也能被轻松的按结构定位和修改。
+紫花与茶杯的案例展示了从照片到代码的转换：路径勾勒轮廓，渐变表现花瓣与茶汤的层次，透明度呈现玻璃质感。
+点击查看[渲染好的图像（PNG）](assets/02lilac.png) ，或者点击查看[图像源码（SVG）](assets/02lilac.svg) ，下载到本地使用浏览器打开。
 
-在这段 4.4 秒的生成动画中，哆啦 A 梦从第 0.33 秒开始举杯，第 1.20 秒完成动作。他在第 1.09 秒开口，此时杯子仍在移动。画面上先出现字幕「咦 茶里有柠檬味」，随后换成「谁放了柠檬片呀」。左侧三段代码分别描述角色动作（CodeVideo）、字幕（CodeLanguage）和语音（CodeAudio）。右下角显示的是重建的语音波形（WaveAudio）。
+<p align="center">
+  <img src="assets/PixelImage-CodeImage.gif" alt="参考照片、逐层绘制的矢量图与同步高亮的 SVG 代码，展示紫花和茶杯如何由代码构成。">
+</p>
 
-[观看有声喝茶演示（MP4）](assets/tea-dialogue.mp4)
+### CodeVideo · 以变换赋动，以时间编排
 
-### CodeLanguage · 排版与书法
+CodeVideo 在图像结构上加入运动与时间：以 `<animateTransform>` 或 CSS `@keyframes` 控制平移、旋转与缩放，将静态物体组织为动态场景。物体如何运动、何时运动，都由代码中的参数与关键帧描述。
+天鹅案例将振翅、身体姿态与水面位移分别交给不同的关键帧规则控制。
+点击查看[渲染好的视频（MP4）](assets/03swan.mp4) ，或者点击查看[视频源码（SVG）](assets/03swan.svg) ，下载到本地使用浏览器打开。
 
-![英文诗行与中文书法分别出现在各自的 SVG 源码旁。](assets/hope-and-spring-dawn.gif)
+<p align="center">
+  <img src="assets/swan-keyframes.gif" alt="天鹅的关键帧、运动轨迹与对应 CSS 代码，展示动作和位移的代码控制。">
+</p>
 
-在**排版**（Typography）中，CodeLanguage 将文字保存为可编辑的文本，并指定字体、对齐方式和行距。在艾米莉·狄金森的 *Hope is the thing with feathers* 中，每行诗都是一个 SVG `<text>` 元素。各行的 `x` 坐标相同，因此左端对齐。诗节之间的 `y` 坐标间距更大，将全诗分为三节。
 
-在**书法**（Calligraphy）中，CodeLanguage 可以用矢量路径描述笔画的形状和书写顺序。在孟浩然的《春晓》中，每个字各占一个 SVG `<g>` 分组。组内的 `ink` 路径定义字形轮廓，`median` 路径按笔顺编号，逐笔描出书写轨迹。全诗竖排四列，首句「春眠不觉晓」从最右列顶端向下读。
+## 语言｜以码书文
 
-![从左至右分别是志莽行书（Zhi Mang Xing）、英文衬线体 Playfair Display 和英文手写体 Kaushan Script](assets/lettering-styles.jpg)
+CodeLanguage 将文字内容与字形表达统一写入代码，既支持可编辑的多语种排版，也支持以矢量路径呈现艺术书法。我们区分了两种文字生成：
+- **以 `<text>` 排版**：保留文字内容，以字体、坐标与间距控制版式。英文诗 *Hope is the thing with feathers* 按行组织为文本元素，文字与布局均可直接编辑。
+- **以 `<path>` 写字**：描述字形轮廓与书写轨迹。《春晓》按字组织 `<g>` 分组，以 `ink` 路径定义轮廓、`median` 路径描述笔顺，呈现竖排书法。
+点击查看书写轨迹[渲染好的图像（PNG）](assets/04spring.png) ，或者点击查看[图像源码（SVG）](assets/04spring.svg) ，下载到本地使用浏览器打开。
 
-### CodeImage · 物体与外观
+<p align="center">
+  <img src="assets/hope-and-spring-dawn.gif" alt="英文诗行与中文书法分别由文本标签和字形路径呈现，旁边展示对应的 SVG 代码。">
+</p>
 
-![三个面板依次展示紫花与茶杯的静物照片、逐步绘制的矢量图，以及同步高亮的 SVG 源码。](assets/PixelImage-CodeImage.gif)
 
-CodeImage 将构成同一物体的 SVG 路径和基本图形放在一个 `<g>` 分组中。左侧的照片是 PixelImage 输入，中间逐层重绘这幅静物，右侧同步高亮当前图形的 SVG 代码。渐变让丁香花瓣从浅紫过渡到深紫，也让茶汤从琥珀色过渡到棕色。玻璃杯碟用椭圆描出清晰的边缘，半透明的填充让下方的背景透出来。动图接近结尾时，各层短暂分开，展示了成图中物体之间的遮挡关系。
 
-CodeImage 按物体或部件为分组命名，因此可以按名称找到要编辑的部位。以下图的电吉他为例，`g-body-top` 和 `g-body-side` 两组中的路径分别引用了琴身正面和侧面的渐变。只需修改这些渐变中的 13 个 `stop-color` 值，就能将琴身从红橙色改为蓝色。两幅图中的琴身、琴颈、护板、拾音器和琴弦都使用相同的路径。
 
-![同一把电吉他改色前后，左侧为红橙色琴身，右侧为蓝色琴身，琴弦和拾音器的位置相同](assets/guitar-recolor.jpg)
+## 音频｜以码传声
 
-### CodeVideo · 运动与时间
+CodeAudio 将声音写为可解码的频率成分与能量参数：以 `<cosine>` 存储分窗后的量化余弦系数，以 `<band>` 描述低幅噪声的背景能量包络，配合增益参数，统一表征语音、音效与音乐。
+JavaScript 解码器读取这些参数，合成各窗口的波形，再将相邻窗口重叠相加，得到可播放的声音。图中的 WaveAudio 即解码得到的波形；该样例由 107 行代码重建出 73,168 个采样点。
 
-![播放指针经过九个天鹅关键帧。左下方的 CSS 高亮当前关键帧，右下方的蓝色轨迹连起九个位置，并标出 0%、50% 和 100% 处的坐标。](assets/swan-keyframes.gif)
+![JavaScript 解码器读取音频代码，逐步合成频率成分并重建语音波形。](assets/codeaudio-reconstruction.gif)
+点击查看渲染好的声音（MP3）\[[语音](assets/02voice.mp3)|[音乐](assets/03music.mp3)|[音效](assets/01bird.mp3)\]，
+或者点击查看对应的音频源码（SVG）\[[语音](assets/02voice.svg)|[音乐](assets/03music.svg)|[音效](assets/01bird.svg)\] ，下载到本地使用浏览器打开。
+（注意：由于部分浏览器对自动播放声音的限制，可能需要点击屏幕才能播放声音）
 
-CodeVideo 可以用 SVG 的 `<animateTransform>` 或 CSS 的 `@keyframes` 对一组路径进行平移、旋转或缩放。上方的动画根据实拍视频重现了天鹅振翅的动作。翅膀的挥动、翼尖的弯折、身体的倾斜和颈部曲线的变化，分别由不同的 CSS 关键帧规则控制。
 
-天鹅振翅的同时，`kf_swim` 规则控制整只天鹅在水面上移动。蓝色轨迹连接它在 4 秒内经过的九个关键帧位置。浏览器在相邻位置之间做线性插值。随着播放指针前进，`translate` 读数同步显示当前的水平和垂直位移。[查看原分辨率关键帧演示（MP4）](assets/swan-keyframes.mp4)
 
-[![CodeVideo 播放片段，一只白天鹅在深色水面上展开双翅、向下拍水](assets/swan-motion.webp)](assets/swan.mp4)
 
-同样的写法也能编排多个物体。夜间车流用 30 条关键帧规则，让 52 辆车在 5 秒内双向穿行。雨檐案例则保留参考图中的屋顶和墙面，只让远、中、近三层雨线各自运动。
 
-### CodeAudio · 声音的频率与增益
 
-#### 从 CodeImage 到 CodeAudio
+### 从曲线到波形
 
-![左侧移动控制点，贝塞尔曲线随之弯曲。右侧改变一个余弦系数，各分量叠加形成的波形随之变化。](assets/bezier-and-cosine.gif)
+![左侧调整控制点改变贝塞尔曲线，右侧调整余弦系数改变合成波形。](assets/bezier-and-cosine.gif)
 
-CodeImage 对控制点的位置加权求和，绘出贝塞尔曲线。以左侧的二次曲线为例，移动中间控制点时，曲线上 `t = 0.5` 处的点沿同一方向移动，位移是控制点的一半。
+CodeImage 通过控制点的加权组合绘制曲线，CodeAudio 通过加窗余弦分量的加权组合重建声音。前者调整空间中的形状，后者调整时间中的振荡，两者都以显式参数组织内容。
 
-CodeAudio 把同一思路用于声音，将加窗后的余弦分量加权求和。在右侧，增大一个系数的绝对值，就会增强这一窗波形中对应频率的振荡。具体来说，CodeAudio 将波形分成相互重叠的短窗，用面向代码的离散余弦变换（C-DCT）对各窗的余弦系数进行编码。C-DCT 基于修正离散余弦变换（MDCT）。
+### 分窗与编码
 
-#### 音频分窗
+[![音频被划分为相互重叠的短窗，每个窗口对应一组余弦系数代码。](assets/codeaudio-windowing.gif)](assets/audio-windows.jpg)
 
-[![普通话波形的一段被放大为多个相互重叠的短窗，右侧同步高亮对应的余弦系数代码。](assets/codeaudio-windowing.gif)](assets/audio-windows.jpg)
+CodeAudio 将波形划分为相互重叠的短窗，采用基于修正离散余弦变换（MDCT）的 C-DCT 编码余弦系数。图示普通话样例采用 16 kHz 采样率，窗口长 64 毫秒、步长 32 毫秒；每个 `<cosine>` 元素记录一窗中选取的频率序号及其量化系数。
 
-这段普通话以 16 kHz 采样。每个窗口覆盖 64 毫秒（1,024 个采样点），每隔 32 毫秒（512 个采样点）开始一个新窗口，因此相邻两窗重叠一半。每个 `<cosine>` 元素记录一窗中选取的频率序号及其量化系数。
+### 系数与增益
 
-#### 窗内的余弦分量
+![加窗余弦分量按带符号系数叠加，形成窗口内的音频波形。](assets/codeaudio-cosines.gif)
 
-![十个加窗余弦分量逐一出现，相加后得到深色波形。右侧列出各分量的频率和带符号系数。](assets/codeaudio-cosines.gif)
-
-语音第 3.584 秒处的窗口编号为 112，包含十个余弦分量。深色曲线是它们的和。`bins` 记录频率序号与带符号系数，`gainOffsetDb` 表示该窗相对所在块的增益偏移。
-
-下面这行来自单簧管圆舞曲。它记录第 9.536 秒处的一个窗口，相对所在块的增益偏移为 −20 dB，频率序号 50 对应的带符号系数为 −9。
+`bins` 存储频率序号与带符号系数，`gainOffsetDb` 控制窗口相对所在块的增益偏移。例如，下面这行来自单簧管圆舞曲，记录第 9.536 秒处窗口的增益偏移，以及频率序号 50 对应的量化系数：
 
 ```xml
 <cosine at="9.536s" gainOffsetDb="-20" bins="50:-9"/>
 ```
 
-#### 波形重建
+## 引用
 
-![解码器逐行高亮左侧代码，右侧逐步显示频率成分和重建的语音波形。](assets/codeaudio-reconstruction.gif)
-
-固定的 JavaScript 解码器读取 `<cosine>` 中的主要频率成分和 `<band>` 中的背景能量包络，先在每个窗内求和，再将相邻窗口重叠相加，得到 WaveAudio。这个例子用 107 行代码还原出 73,168 个音频采样点。[播放有声重建演示（MP4）](assets/codeaudio-reconstruction.mp4)
-
-可以在普通话样例中听到连续的语音，也可以在圆舞曲中听到乐句之间的停顿。[11.4 秒普通话长句](assets/mandarin-speech.mp4) · [10 秒单簧管圆舞曲](assets/clarinet.mp4)
-
-## 统一多模态代码生成
-
-基于这一共享表示，Qwen-SVG 可以在统一的条件代码生成框架下完成以下九项多模态生成任务。更多案例请访问[演示案例库](http://139.196.227.41:39538/library.html)。
-
-### [NaturalLanguage-to-CodeLanguage](assets/figures/NaturalLanguage-to-CodeLanguage.png)
-
-![《江雪》的四行诗句以毛笔书法呈现，旁边展示生成的 SVG 代码。](assets/nine-task-gifs/01-T2L-江雪.gif)
-
-[竖排「文书处理」](assets/vertical-layout.jpg)（四字正立，先读右列的「文、书」，再读左列的「处、理」） · [三种书体](assets/lettering-styles.jpg)
-
-### [NaturalLanguage-to-CodeImage](assets/figures/NaturalLanguage-to-CodeImage.png)
-
-![CodeImage 绘出阳光下盛着橙子的木碗，其中一个橙子已经切开。](assets/nine-task-gifs/02-T2I-木碗里的橙子.gif)
-
-[格子桌布上的葱爆羊肉](assets/scallion-lamb.mp4)
-
-### [NaturalLanguage-PixelImage-to-CodeImage](assets/figures/NaturalLanguage-PixelImage-to-CodeImage.png)
-
-![一对新人在夕阳下坐在水边，参考照片与 CodeImage 绘制的图像并排展示。](assets/nine-task-gifs/03-TI2I-落日下的婚礼.gif)
-
-[电吉他](assets/electric-guitar.mp4) · [花瓶与牡丹](assets/peony-vase.mp4)
-
-### [NaturalLanguage-to-CodeVideo](assets/figures/NaturalLanguage-to-CodeVideo.png)
-
-![蟹老板在工作间接住滚动的木招牌。](assets/nine-task-gifs/04-T2V-蟹老板接住滚动的招牌.gif)
-
-[高架桥下的夜间车流](assets/night-traffic.mp4) · [蟹老板接住招牌](assets/workshop-sign.mp4) · [黄昏公路上的皮卡](assets/highway-pickup.mp4)
-
-### [NaturalLanguage-PixelImage-to-CodeVideo](assets/figures/NaturalLanguage-PixelImage-to-CodeVideo.png)
-
-![以瓦檐照片为参考，CodeVideo 生成了雨从屋檐前落下的动画。](assets/nine-task-gifs/05-TI2V-瓦檐下的雨.gif)
-
-[瓦檐下的三层雨线](assets/rainy-eaves.mp4)
-
-### [NaturalLanguage-PixelVideo-to-CodeVideo](assets/figures/NaturalLanguage-PixelVideo-to-CodeVideo.png)
-
-![橙黑色蝴蝶在橙红色花丛中振翅，参考视频与 CodeVideo 生成的动画并排展示。](assets/nine-task-gifs/06-V2V-橙红花上的蝴蝶.gif)
-
-[天鹅振翅](assets/swan.mp4) · [蝴蝶飞行](assets/butterfly.mp4) · [路口的摩托车](assets/motorcycles.mp4) · [集装箱船驶过海面](assets/container-ship.mp4)
-
-### [NaturalLanguage-to-CodeAudio](assets/figures/NaturalLanguage-to-CodeAudio.png)
-
-![十秒单簧管圆舞曲的波形与频谱图旁展示了生成的 CodeAudio。](assets/nine-task-gifs/07-T2A-单簧管圆舞曲.gif)
-
-[普通话长句](assets/mandarin-speech.mp4) · [两种音色的对白](assets/two-voices.mp4) · [四角色配音](assets/four-voices.mp4) · [单簧管圆舞曲](assets/clarinet.mp4)
-
-### [NaturalLanguage-to-CodeVideo-CodeAudio](assets/figures/NaturalLanguage-to-CodeVideo-CodeAudio.png)
-
-![黄昏时，哆啦 A 梦说完话，把书放回公园的共享书架。画面旁展示了语音波形和生成的代码。](assets/nine-task-gifs/08-T2AV-放回公园共享书架.gif)
-
-[喝茶对白](assets/tea-dialogue.mp4) · [推糖罐的玻璃声](assets/sugar-jar.mp4) · [神社摇铃](assets/shrine-bell.mp4)
-
-### [NaturalLanguage-PixelImage-to-CodeVideo-CodeAudio](assets/figures/NaturalLanguage-PixelImage-to-CodeVideo-CodeAudio.png)
-
-![小丸子把雪球投进铁桶，与姐姐交谈。首帧参考图与生成的音画场景并排展示。](assets/nine-task-gifs/09-TI2AV-雪球不打人.gif)
-
-[书桌前喝牛奶](assets/desk-dialogue.mp4) · [隔桌对话与口型](assets/table-dialogue.mp4) · [跨作品角色对话](assets/crossover-dialogue.mp4) · [托盘落桌与台词](assets/serving-tray.mp4)
-
-## 项目进展
-
-目前九类任务均已有可运行样例。接下来的评测包括在 Qwen-Image-Bench 上与 GPT、Claude、Gemini 对比，以及量化代码长度与表示成本。项目也在完善解码器和运行时规范，并研究更长片段中的音画同步与一致性。
+```bibtex
+@misc{QwenSVG,
+  title  = {{Qwen-SVG}: Unified Vision-Language-Audio Generation via Pure Code Representation},
+  author = {Zhang, Zekai and Zhang, Yanran and Yin, Shengming and Yan, Kun and Xu, Xiao and Liu, Dayiheng and Zheng, Bo and Wu, Chenfei},
+  year   = {2026},
+  month  = dec
+}
+```

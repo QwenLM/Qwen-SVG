@@ -1,142 +1,114 @@
-# Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
-
-[![切换到简体中文](assets/lang-zh-cn.svg)](README.zh-CN.md)
-
-Zekai Zhang, Yanran Zhang, Shengming Yin, Xiao Xu, Kun Yan, Bo Zheng, Chenfei Wu
-
-![Qwen-SVG, unified vision-language-audio generation via pure code representation](assets/qwen-svg-banner.jpg)
-
-## Abstract
-
-Language expresses meaning through words, images and videos capture appearance and motion in pixels, and audio records changes in amplitude over time. Qwen-SVG brings these modalities into a single code document. CodeLanguage represents multilingual text as typeset characters or glyph outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. CodeAudio represents speech, sound effects, and music with quantized cosine coefficients, gains, and band energies. A browser renders the scene, and a JavaScript decoder reconstructs the waveform. With this shared representation, we treat diverse multimodal generation tasks as instances of a single code generation problem.
-
-![Figure 1. Prompts, code excerpts, and rendered outputs for the nine generation tasks.](assets/figures/overview.png)
+<p align="center">
+  <img src="assets/banner_en.webp" alt="Qwen-SVG generates visuals, language, and audio through a shared code representation">
+</p>
 
 
+<p align="center">
+  📖 <a href="README.zh-CN.md">Chinese</a> &nbsp;|&nbsp;
+  🌐 <a href="README.md">English</a>
+</p>
 
-## Unified Multimodal Code Representation
+<p align="center">
+  🏠 <a href="HOMEPAGE_URL">Homepage</a> &nbsp;|&nbsp;
+  📝 <a href="BLOG_URL">Blog</a> &nbsp;|&nbsp;
+  📄 <a href="PAPER_URL">Paper</a>
+</p>
 
-| Modality | Conventional Representation | Code Representation | What the code specifies |
-| --- | --- | --- | --- |
-| Language | NaturalLanguage | CodeLanguage | Unicode text and its layout, or the contours of individual glyphs |
-| Image | PixelImage | CodeImage | Objects, vector paths, fills, and gradients |
-| Video | PixelVideo | CodeVideo | The motion and visibility of scene elements over time |
-| Audio | WaveAudio | CodeAudio | Frequency coefficients, gains, and band energies used to synthesize a waveform |
+## Overview
 
-### An audiovisual scene in only one code document
+**Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code.**
 
-![Code appears line by line on the left. Three panels on the right show Doraemon lifting a teacup, the Chinese dialogue subtitles, and the speech waveform.](assets/tea-scene.gif)
+- **Vision | Drawing with code 🎨** — Images and videos use `<path>` to draw shapes, `<linearGradient>` to depict light and shadow, and `<animateTransform>` to set objects in motion.
+- **Language | Writing with code ✍️** — `<text>` lays out multilingual text, while `<path>` traces letterforms and calligraphic strokes.
+- **Audio | Synthesizing sound with code 🎵** — `<cosine>` stores quantized cosine coefficients, and `<band>` represents low-level noise. A JavaScript decoder uses both to reconstruct speech, sound effects, and music.
 
-In the 4.4-second generated scene, Doraemon lifts a cup. The Chinese subtitles “咦 茶里有柠檬味” and “谁放了柠檬片呀” appear in sequence. The cup rises from 0.33 to 1.20 seconds. Speech begins at 1.09 seconds, while the cup is still moving. The three sections of code on the left specify the character’s motion (CodeVideo), the subtitles (CodeLanguage), and the speech (CodeAudio).
+## One code file for visuals, text, and sound
 
-### CodeLanguage
+![The generated code appears on the left. On the right, three panels show the character’s movements, the Chinese subtitles, and the reconstructed speech waveform.](assets/tea-scene.gif)
 
-![English verse and Chinese calligraphy appear beside their respective SVG source.](assets/hope-and-spring-dawn.gif)
-
-For **typography**, CodeLanguage represents words as editable text and specifies their typeface, alignment, and spacing. In Emily Dickinson’s *Hope is the thing with feathers*, each line of verse is an SVG `<text>` element. A shared `x` coordinate aligns the lines on the left, and larger gaps between `y` positions separate the three stanzas.
-
-For **calligraphy**, CodeLanguage can represent each character as a set of vector paths that describe its brushstrokes. In Meng Haoran’s *Spring Dawn* (春晓), each character has an SVG `<g>` group. Its `ink` paths define the outline, and its numbered `median` paths trace the strokes in writing order. The opening line, 春眠不觉晓, runs down the rightmost of four columns.
-
-### CodeImage
-
-![Three panels show a still-life photograph with purple flowers and tea, its progressive vector rendering, and the highlighted SVG source.](assets/PixelImage-CodeImage.gif)
-
-In CodeImage, an SVG `<g>` element groups the paths and basic shapes that make up an object. The center panel reconstructs the PixelImage photograph on the left, layer by layer, while the right panel highlights the SVG for the shape being drawn. Gradients shade the lilac petals from pale to deep purple and the tea from amber to brown. An ellipse gives the glass saucer a visible rim and a translucent fill that lets the background show through.
-
-This semantic grouping makes it easy to find and edit a single part of an object. On the electric guitar below, for example, the paths in `g-body-top` and `g-body-side` reference the gradients that color the body. Changing just 13 `stop-color` values in these gradients turns the finish from red-orange to blue. Both renderings use the same paths for the body, neck, pickguard, pickups, and strings.
-
-![The same guitar with a red-orange finish on the left and a blue finish on the right. The strings and pickups line up in both versions.](assets/guitar-recolor.jpg)
-
-### CodeVideo
-
-![A playhead moves across nine swan keyframes. Below it, the active CSS keyframe is highlighted on the left. A blue path on the right connects the nine positions, with coordinates marked at 0%, 50%, and 100%.](assets/swan-keyframes.gif)
-
-CodeVideo can move, rotate, or scale a group of paths using SVG `<animateTransform>` or CSS `@keyframes`. The animation above recreates a swan’s wingbeats from reference footage. Separate CSS keyframe rules control the sweep of the wings, the flex of the wingtips, the tilt of the body, and the curve of the neck.
-
-As the swan beats its wings, the `kf_swim` rule moves the whole bird across the water. The blue path connects its nine keyframe positions over four seconds. The browser interpolates linearly between those positions, and the `translate` readout shows the current horizontal and vertical offsets as the playhead advances.
+The tea scene uses **CodeImage for appearance, CodeVideo for motion, CodeLanguage for subtitles, and CodeAudio for sound**.
+CodeImage draws Doraemon and his teacup. CodeVideo animates him lifting the cup, CodeLanguage displays his dialogue as subtitles, and CodeAudio encodes his voice.
+All four appear in a single SVG file. The browser renders the scene, and JavaScript decodes the audio.
+[Watch the rendered video with sound (MP4)](assets/01doreamen.mp4) or download the [source file (SVG)](assets/01doreameng.svg) and open it in your browser. (If your browser blocks audio autoplay, click the scene to hear the sound.)
 
 
-### CodeAudio
+## Vision | Drawing with code
 
-#### From CodeImage to CodeAudio
+### CodeImage · Paths for shape and gradients for color
 
-![Moving a control point bends the Bézier curve on the left. On the right, changing one cosine coefficient reshapes the summed waveform.](assets/bezier-and-cosine.gif)
+CodeImage builds objects from `<path>` elements and basic shapes. Gradients such as `<linearGradient>` depict lighting and materials, while `<g>` groups elements by object or part. This structure makes it easy to find and edit individual parts of a rendered image.
+The photograph of lilacs and a teacup shows how a photo translates into code. Paths trace the outlines, gradients capture variations in the color of the petals and the tea, and opacity gives the glass its translucent appearance.
+View the [rendered image (PNG)](assets/02lilac.png) or download the [image source (SVG)](assets/02lilac.svg) and open it in your browser.
 
-CodeImage traces a Bézier curve by taking a weighted sum of its control points. In the quadratic example on the left, moving the middle control point shifts the curve at `t = 0.5` in the same direction by half the distance.
 
-CodeAudio applies the same idea to sound by summing weighted, windowed cosines. On the right, increasing the magnitude of one coefficient strengthens the corresponding oscillation in that window of the waveform. Specifically, CodeAudio divides the waveform into short, overlapping windows and encodes their cosine coefficients with the Code-oriented Discrete Cosine Transform (C-DCT), an adaptation of the modified discrete cosine transform (MDCT).
+![A reference photo of lilacs and a teacup appears alongside the vector image drawn layer by layer. The corresponding SVG code is highlighted as each layer appears.](assets/PixelImage-CodeImage.gif)
 
-#### Overlapping windows
 
-[![A section of the Mandarin speech waveform expands into overlapping windows, with the corresponding cosine entries highlighted on the right.](assets/codeaudio-windowing.gif)](assets/audio-windows.jpg)
+### CodeVideo · Animating objects with timed transforms
 
-This Mandarin speech sample uses a 16 kHz sampling rate. Each window spans 64 ms (1,024 samples) and starts 32 ms (512 samples) after the previous one, so adjacent windows overlap by half. Each `<cosine>` element records selected frequency bins and their quantized coefficients for one window.
+CodeVideo adds motion and timing to an image. It uses `<animateTransform>` or CSS `@keyframes` to move, rotate, and scale objects in a static scene. Parameters and keyframes specify how each object moves and when.
+Separate keyframe rules control the swan’s wingbeats, its posture, and its movement across the water.
+Watch the [rendered video (MP4)](assets/03swan.mp4) or download the [video source (SVG)](assets/03swan.svg) and open it in your browser.
 
-#### Cosine components
 
-![Ten windowed cosine components stack up and sum to the dark waveform. The panel on the right shows each component’s frequency and signed coefficient.](assets/codeaudio-cosines.gif)
+![The swan’s keyframes, motion path, and corresponding CSS show how the code controls its movements and position.](assets/swan-keyframes.gif)
 
-At 3.584 seconds into the speech sample, window 112 contains ten main cosine components. The dark trace shows their sum. The `bins` field identifies the frequency bins and their signed coefficients, while `gainOffsetDb` sets the window’s gain relative to its block.
 
-For example, at 9.536 seconds, the window has a gain offset of −20 dB relative to its block. Frequency bin 50 has a signed coefficient of −9.
+
+## Language | Writing with code
+
+CodeLanguage encodes both the text and the shapes of its characters. It supports editable multilingual typesetting and calligraphy drawn with vector paths. Text can take two forms.
+- **Typesetting with `<text>`** preserves the characters and uses fonts, coordinates, and spacing to control the layout. Each line of the English poem *Hope is the thing with feathers* is a separate text element, so both the words and the layout can be edited directly.
+- **Writing with `<path>`** captures character outlines and the paths of individual strokes. In “Spring Dawn,” each character has its own `<g>` group. The `ink` paths define its outline, and the `median` paths trace its strokes in writing order. The result is a poem written in vertical calligraphy.
+View the [rendered stroke paths (PNG)](assets/04spring.png) or download the [image source (SVG)](assets/04spring.svg) and open it in your browser.
+
+![Text elements form the lines of English verse, and glyph paths form the Chinese calligraphy. The corresponding SVG code appears beside each example.](assets/hope-and-spring-dawn.gif)
+
+
+
+
+
+## Audio | Synthesizing sound with code
+
+CodeAudio represents speech, sound effects, and music through frequency components, energy values, and gain. Each `<cosine>` element stores quantized cosine coefficients for one window. The `<band>` elements describe the background energy envelope of low-level noise.
+The JavaScript decoder reads these parameters, synthesizes a waveform for each window, and adds the waveforms where adjacent windows overlap. The figure labels the resulting waveform WaveAudio. In this example, 107 lines of code reconstruct 73,168 audio samples.
+
+![The JavaScript decoder reads the audio code and synthesizes the frequency components step by step to reconstruct the speech waveform.](assets/codeaudio-reconstruction.gif)
+
+
+Listen to the rendered audio (MP3) \[[Speech](assets/02voice.mp3)|[Music](assets/03music.mp3)|[Sound effects](assets/01bird.mp3)\],
+or download the corresponding audio source (SVG) \[[Speech](assets/02voice.svg)|[Music](assets/03music.svg)|[Sound effects](assets/01bird.svg)\] and open it in your browser.
+(If your browser blocks audio autoplay, click the page to hear the sound.)
+
+### From curves to waveforms
+
+![On the left, moving a control point changes a Bézier curve. On the right, changing a cosine coefficient reshapes the synthesized waveform.](assets/bezier-and-cosine.gif)
+
+CodeImage draws a curve from a weighted combination of control points. CodeAudio reconstructs sound from a weighted combination of windowed cosine components. Adjusting a control point changes a shape in space, while adjusting a coefficient changes an oscillation over time. Both representations make those parameters explicit.
+
+### Windowing and encoding
+
+![The audio waveform is divided into overlapping windows, each paired with the code for its cosine coefficients.](assets/codeaudio-windowing.gif)
+
+CodeAudio divides the waveform into short, overlapping windows. It encodes their cosine coefficients using C-DCT, a transform based on the modified discrete cosine transform (MDCT). The Mandarin speech sample shown here uses a 16 kHz sampling rate, a 64 ms window, and a 32 ms hop. Each `<cosine>` element records the selected frequency-bin indices and their quantized coefficients for one window.
+
+### Coefficients and gain
+
+![Windowed cosine components are weighted by their signed coefficients and summed to form the waveform for one window.](assets/codeaudio-cosines.gif)
+
+`bins` stores frequency-bin indices and their signed coefficients. `gainOffsetDb` sets the gain offset of a window relative to its block. In this line from the clarinet waltz, the window at 9.536 seconds has a gain offset of −20 dB, and bin 50 has a quantized coefficient of −9.
 
 ```xml
 <cosine at="9.536s" gainOffsetDb="-20" bins="50:-9"/>
 ```
 
-#### Waveform reconstruction
-
-![The decoder highlights successive code entries on the left as the frequency components and reconstructed speech waveform appear on the right.](assets/codeaudio-reconstruction.gif)
-
-A fixed JavaScript decoder reads the dominant components from `<cosine>` and the background energy envelope from `<band>`. It sums the contributions within each window, then adds the overlapping windows to reconstruct the waveform. In this example, 107 code rows produce 73,168 audio samples. [Hear the reconstruction (MP4)](assets/codeaudio-reconstruction.mp4)
-
-
-## Unified Multimodal Code Generation
-
-Our shared code representation lets Qwen-SVG perform different multimodal generation tasks within a single conditional code generation framework. For more examples, visit the [Case library](http://139.196.227.41:39538/library.html).
-
-### NaturalLanguage-to-CodeLanguage
-
-![The four lines of River Snow (江雪) appear in Chinese brush calligraphy beside the generated SVG.](assets/nine-task-gifs/01-T2L-江雪.gif)
-
-### NaturalLanguage-to-CodeImage
-
-![CodeImage renders a wooden bowl of oranges, one cut open, on a sunlit table.](assets/nine-task-gifs/02-T2I-木碗里的橙子.gif)
-
-
-### NaturalLanguage-PixelImage-to-CodeImage
-
-![A photograph of a bride and groom by the water at sunset appears alongside its CodeImage rendering.](assets/nine-task-gifs/03-TI2I-母亲节早餐.gif)
-
-
-### NaturalLanguage-to-CodeVideo
-
-![Mr. Krabs catches a rolling wooden sign in the workshop.](assets/nine-task-gifs/04-T2V-玛吉发脾气.gif)
-
-
-### NaturalLanguage-PixelImage-to-CodeVideo
-
-![Rain falls past a tiled roof in the animation generated from the reference photograph.](assets/nine-task-gifs/05-TI2V-瓦檐下的雨.gif)
-
-
-### NaturalLanguage-PixelVideo-to-CodeVideo
-
-![An orange-and-black butterfly beats its wings on orange-red flowers in the reference video and the CodeVideo rendering.](assets/nine-task-gifs/06-V2V-草地上的鸡群.gif)
-
-
-### NaturalLanguage-to-CodeAudio
-
-![The waveform and spectrogram of a ten-second clarinet waltz appear beside the generated CodeAudio.](assets/nine-task-gifs/07-T2A-单簧管圆舞曲.gif)
-
-
-### NaturalLanguage-to-CodeVideo-CodeAudio
-
-![Doraemon speaks and returns a book to a park bookshelf at sunset. The scene appears alongside its waveform and generated code.](assets/nine-task-gifs/08-T2AV-放回公园共享书架.gif)
-
-
-### NaturalLanguage-PixelImage-to-CodeVideo-CodeAudio
-
-![Maruko tosses a snowball into a metal bucket and exchanges lines with her older sister. The reference image appears alongside the generated scene.](assets/nine-task-gifs/09-TI2AV-雪球不打人.gif)
-
-
 ## Citation
+
+```bibtex
+@misc{QwenSVG,
+  title  = {{Qwen-SVG}: Unified Vision-Language-Audio Generation via Pure Code Representation},
+  author = {Zhang, Zekai and Zhang, Yanran and Yin, Shengming and Yan, Kun and Xu, Xiao and Liu, Dayiheng and Zheng, Bo and Wu, Chenfei},
+  year   = {2026},
+  month  = dec
+}
+```
