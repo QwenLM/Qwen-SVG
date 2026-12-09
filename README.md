@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=Bp%2Fagh%2FkrRbZ%2FZohg2u6uvqNo3c%3D" alt="Qwen-SVG generates visuals, language, and audio through a shared code representation">
+  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=Bp%2Fagh%2FkrRbZ%2FZohg2u6uvqNo3c%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=dYGNbUspkuEnetr5x%2BvH%2FRBvg%2BE%3D" alt="Qwen-SVG generates visuals, language, and audio through a shared code representation"></a>
 </p>
 
 
@@ -24,7 +24,7 @@
 
 ## One code file for visuals, text, and sound
 
-![The generated code appears on the left. On the right, three panels show the character’s movements, the Chinese subtitles, and the reconstructed speech waveform.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/ae59879-20261208T181805Z/assets/tea-scene.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=bxklzLtdYkQ%2BJFMTKBP7fDsEbjE%3D)
+[![The generated code appears on the left. On the right, three panels show the character’s movements, the Chinese subtitles, and the reconstructed speech waveform.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/tea-scene.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=%2FIf%2BKJagmLShe9mH5IXEDmw4bIM%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/ae59879-20261208T181805Z/assets/tea-scene.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=bxklzLtdYkQ%2BJFMTKBP7fDsEbjE%3D)
 
 The tea scene uses **CodeImage for appearance, CodeVideo for motion, CodeLanguage for subtitles, and CodeAudio for sound**.
 CodeImage draws Doraemon and his teacup. CodeVideo animates him lifting the cup, CodeLanguage displays his dialogue as subtitles, and CodeAudio encodes his voice.
@@ -41,7 +41,7 @@ The photograph of lilacs and a teacup shows how a photo translates into code. Pa
 View the [rendered image (PNG)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/02lilac.png?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=DL9nNUz1Ujs5%2FmoBtWpllS4FPgk%3D) or download the [image source (SVG)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/add-project-page/97da417-20261208T181654Z/assets/lilac.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=0%2BKdR4J6u7zsiKVW2cnOTnw2Fck%3D) and open it in your browser.
 
 
-![A reference photo of lilacs and a teacup appears alongside the vector image drawn layer by layer. The corresponding SVG code is highlighted as each layer appears.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/PixelImage-CodeImage.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Mvk0Ukky7l4HOvgRwAcU7b%2B5HxE%3D)
+[![A reference photo of lilacs and a teacup appears alongside the vector image drawn layer by layer. The corresponding SVG code is highlighted as each layer appears.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/PixelImage-CodeImage.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=QFMSC8SRVSF6enDmUPPZ9Jrrv7Q%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/PixelImage-CodeImage.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Mvk0Ukky7l4HOvgRwAcU7b%2B5HxE%3D)
 
 
 ### CodeVideo · Animating objects with timed transforms
@@ -51,7 +51,7 @@ Separate keyframe rules control the swan’s wingbeats, its posture, and its mov
 Watch the [rendered video (MP4)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/03swan.mp4?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=lnaJ9uYFEoilM9OOZo0Xh%2FjijN8%3D) or download the [video source (SVG)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/add-project-page/97da417-20261208T181654Z/case-assets/cases/E06/output.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Tvkm%2FRp2gLqdMQuknRo3PlxMZAg%3D) and open it in your browser.
 
 
-![The swan’s keyframes, motion path, and corresponding CSS show how the code controls its movements and position.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/swan-keyframes.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=JIygJveOX5VHYnyZ92o%2FSiDwQRk%3D)
+[![The swan’s keyframes, motion path, and corresponding CSS show how the code controls its movements and position.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/swan-keyframes.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=fsTN45KS2YsIypNJXUKzZ2EG3dM%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/swan-keyframes.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=JIygJveOX5VHYnyZ92o%2FSiDwQRk%3D)
 
 
 
@@ -62,7 +62,7 @@ CodeLanguage encodes both the text and the shapes of its characters. It supports
 - **Writing with `<path>`** captures character outlines and the paths of individual strokes. In “Spring Dawn,” each character has its own `<g>` group. The `ink` paths define its outline, and the `median` paths trace its strokes in writing order. The result is a poem written in vertical calligraphy.
 View the [rendered stroke paths (PNG)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/04spring.png?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=QDCf1NKG8%2B4OgnApryYaaLZ96vA%3D) or download the [image source (SVG)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/04spring.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Jnh8PRdVgvsXs7fO8hCxT8HpgF8%3D) and open it in your browser.
 
-![Text elements form the lines of English verse, and glyph paths form the Chinese calligraphy. The corresponding SVG code appears beside each example.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/hope-and-spring-dawn.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=5a3VwtKbjckVo55Ub7qpvQLCva8%3D)
+[![Text elements form the lines of English verse, and glyph paths form the Chinese calligraphy. The corresponding SVG code appears beside each example.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/hope-and-spring-dawn.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Jr1fDwD%2FAJjcE7ZwIHPidiwmqQE%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/hope-and-spring-dawn.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=5a3VwtKbjckVo55Ub7qpvQLCva8%3D)
 
 
 
@@ -73,7 +73,7 @@ View the [rendered stroke paths (PNG)](https://ofasys-vgen-shanghai.oss-cn-shang
 CodeAudio represents speech, sound effects, and music through frequency components, energy values, and gain. Each `<cosine>` element stores quantized cosine coefficients for one window. The `<band>` elements describe the background energy envelope of low-level noise.
 The JavaScript decoder reads these parameters, synthesizes a waveform for each window, and adds the waveforms where adjacent windows overlap. The figure labels the resulting waveform WaveAudio. In this example, 107 lines of code reconstruct 73,168 audio samples.
 
-![The JavaScript decoder reads the audio code and synthesizes the frequency components step by step to reconstruct the speech waveform.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-reconstruction.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=AOkzpNIRJx0TIrrGed9SoKQ0NzE%3D)
+[![The JavaScript decoder reads the audio code and synthesizes the frequency components step by step to reconstruct the speech waveform.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/codeaudio-reconstruction.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=expF6PO2BFoiNpcrsfX4Ayi%2FRmQ%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-reconstruction.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=AOkzpNIRJx0TIrrGed9SoKQ0NzE%3D)
 
 
 Listen to the rendered audio (MP3) \[[Speech](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/02voice.mp3?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=FWEmYsVRAqSK9UfvVCbx6RKLRBg%3D)|[Music](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/03music.mp3?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=6m23P2Nf5GE%2BUL6hCV9v1Ba6s3w%3D)|[Sound effects](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/01bird.mp3?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=E%2FdG3UV03AHz86fF2WIW36gTTSY%3D)\],
@@ -82,19 +82,19 @@ or download the corresponding audio source (SVG) \[[Speech](https://ofasys-vgen-
 
 ### From curves to waveforms
 
-![On the left, moving a control point changes a Bézier curve. On the right, changing a cosine coefficient reshapes the synthesized waveform.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/bezier-and-cosine.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=ksaJYttTZx%2FvShhoJt3fzBiVIF8%3D)
+[![On the left, moving a control point changes a Bézier curve. On the right, changing a cosine coefficient reshapes the synthesized waveform.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/bezier-and-cosine.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=8Gd8ODvPNPbCPRMn1Xj3%2BXBDIiA%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/bezier-and-cosine.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=ksaJYttTZx%2FvShhoJt3fzBiVIF8%3D)
 
 CodeImage draws a curve from a weighted combination of control points. CodeAudio reconstructs sound from a weighted combination of windowed cosine components. Adjusting a control point changes a shape in space, while adjusting a coefficient changes an oscillation over time. Both representations make those parameters explicit.
 
 ### Windowing and encoding
 
-![The audio waveform is divided into overlapping windows, each paired with the code for its cosine coefficients.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-windowing.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Mm6UtEP2NKOQb8X39xf860ACYVY%3D)
+[![The audio waveform is divided into overlapping windows, each paired with the code for its cosine coefficients.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/codeaudio-windowing.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=rbauwp7ZmIWItywqA8a7vMNci4E%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-windowing.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Mm6UtEP2NKOQb8X39xf860ACYVY%3D)
 
 CodeAudio divides the waveform into short, overlapping windows. It encodes their cosine coefficients using C-DCT, a transform based on the modified discrete cosine transform (MDCT). The Mandarin speech sample shown here uses a 16 kHz sampling rate, a 64 ms window, and a 32 ms hop. Each `<cosine>` element records the selected frequency-bin indices and their quantized coefficients for one window.
 
 ### Coefficients and gain
 
-![Windowed cosine components are weighted by their signed coefficients and summed to form the waveform for one window.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-cosines.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=X91BxnXcGSp%2B6RNIOlzmSjZxtlM%3D)
+[![Windowed cosine components are weighted by their signed coefficients and summed to form the waveform for one window.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/codeaudio-cosines.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=CFyjQTczYBWLjpDeOO51X0nMqIg%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-cosines.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=X91BxnXcGSp%2B6RNIOlzmSjZxtlM%3D)
 
 `bins` stores frequency-bin indices and their signed coefficients. `gainOffsetDb` sets the gain offset of a window relative to its block. In this line from the clarinet waltz, the window at 9.536 seconds has a gain offset of −20 dB, and bin 50 has a quantized coefficient of −9.
 
