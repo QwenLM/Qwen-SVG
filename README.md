@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=Bp%2Fagh%2FkrRbZ%2FZohg2u6uvqNo3c%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=dYGNbUspkuEnetr5x%2BvH%2FRBvg%2BE%3D" alt="Qwen-SVG generates visuals, language, and audio through a shared code representation"></a>
+  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=Bp%2Fagh%2FkrRbZ%2FZohg2u6uvqNo3c%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/banner-hq/19b8159-20261209T110120Z/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=7tvCMTLEflI0r1TrHMefrsDEz4I%3D" alt="Qwen-SVG generates visuals, language, and audio through a shared code representation"></a>
 </p>
 
 

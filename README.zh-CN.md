@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/banner_zh.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=eB7euPPwewBwS6xK4pUDTQsrSY0%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/banner_zh.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=zdhsy0wOdCm2WulxtqvK4yV4WAw%3D" alt="Qwen-SVG，视觉、语言与音频的统一代码生成"></a>
+  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/banner_zh.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=eB7euPPwewBwS6xK4pUDTQsrSY0%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/banner-hq/19b8159-20261209T110120Z/banner_zh.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=Oy%2FKtq54z16g7toLaYhBurpkQ10%3D" alt="Qwen-SVG，视觉、语言与音频的统一代码生成"></a>
 </p>
 
 
