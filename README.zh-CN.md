@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/banner_zh.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=eB7euPPwewBwS6xK4pUDTQsrSY0%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/banner-hq/19b8159-20261209T110120Z/banner_zh.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=Oy%2FKtq54z16g7toLaYhBurpkQ10%3D" alt="Qwen-SVG，视觉、语言与音频的统一代码生成"></a>
+  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/Qwen-SVG-Banner-Loop_ZH.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828377255&amp;Signature=oSlkImHiD1Y3Ajbx4W1Y8b%2F2W9I%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/github-previews/Qwen-SVG-Banner-Loop_ZH.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828377255&amp;Signature=kf98Xru3SG0TrKgr8a%2BP4mFq1uY%3D" alt="Qwen-SVG，视觉、语言与音频的统一代码生成"></a>
 </p>
 
 
@@ -53,11 +53,11 @@ CodeImage 以 `<path>` 和基本图形构建物体，以 `<linearGradient>` 等�
 ### CodeVideo · 以变换赋动，以时间编排
 
 CodeVideo 在图像结构上加入运动与时间：以 `<animateTransform>` 或 CSS `@keyframes` 控制平移、旋转与缩放，将静态物体组织为动态场景。物体如何运动、何时运动，都由代码中的参数与关键帧描述。
-天鹅案例将振翅、身体姿态与水面位移分别交给不同的关键帧规则控制。
-点击查看[渲染好的视频（MP4）](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/03swan.mp4?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=lnaJ9uYFEoilM9OOZo0Xh%2FjijN8%3D) ，或者点击查看[视频源码（SVG）](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/add-project-page/97da417-20261208T181654Z/case-assets/cases/E06/output.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Tvkm%2FRp2gLqdMQuknRo3PlxMZAg%3D) ，下载到本地使用浏览器打开。
+蝴蝶案例将扇翅、身体姿态，以及它在花丛间的飘移分别交给不同的关键帧规则控制。
+点击查看[渲染好的视频（MP4）](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/03butterfly.mp4?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828377255&Signature=o%2FeM3t00emeu9j6%2BOZbBrISf4dY%3D) ，或者点击查看[视频源码（SVG）](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/03butterfly.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828377255&Signature=qHHVNVwdIcbkHFNaRsVI1IWa1Eg%3D) ，下载到本地使用浏览器打开。
 
 <p align="center">
-  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/swan-keyframes.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=JIygJveOX5VHYnyZ92o%2FSiDwQRk%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/swan-keyframes.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=fsTN45KS2YsIypNJXUKzZ2EG3dM%3D" alt="天鹅的关键帧、运动轨迹与对应 CSS 代码，展示动作和位移的代码控制。"></a>
+  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/Qwen-SVG-p14-keyframe-corridor-EN.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828377255&amp;Signature=sSFwaDzYk1ylAQvQYDn1mVNFGLw%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/github-previews/Qwen-SVG-p14-keyframe-corridor-EN.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828377255&amp;Signature=HLAKtLmd8X7o0bgw6SVbF3vuqyM%3D" alt="蝴蝶的关键帧、运动轨迹与对应 CSS 代码，展示动作和位移的代码控制。"></a>
 </p>
 
 

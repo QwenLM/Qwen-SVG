@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/main/2ab3fa0-20261209T101332Z/assets/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=Bp%2Fagh%2FkrRbZ%2FZohg2u6uvqNo3c%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/banner-hq/19b8159-20261209T110120Z/banner_en.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828347212&amp;Signature=7tvCMTLEflI0r1TrHMefrsDEz4I%3D" alt="Qwen-SVG generates visuals, language, and audio through a shared code representation"></a>
+  <a href="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/Qwen-SVG-Banner-Loop_EN.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828377255&amp;Signature=8Os8fZjfJVq01hdLgLO%2B2NO0YVw%3D"><img src="https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/github-previews/Qwen-SVG-Banner-Loop_EN.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828377255&amp;Signature=OU%2FsqzDNPJYhS62lrtP5a3%2BTJos%3D" alt="Qwen-SVG generates visuals, language, and audio through a shared code representation"></a>
 </p>
 
 
@@ -50,11 +50,11 @@ View the [rendered image (PNG)](https://ofasys-vgen-shanghai.oss-cn-shanghai.ali
 ### CodeVideo · Animating objects with timed transforms
 
 CodeVideo adds motion and timing to an image. It uses `<animateTransform>` or CSS `@keyframes` to move, rotate, and scale objects in a static scene. Parameters and keyframes specify how each object moves and when.
-Separate keyframe rules control the swan’s wingbeats, its posture, and its movement across the water.
-Watch the [rendered video (MP4)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/03swan.mp4?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=lnaJ9uYFEoilM9OOZo0Xh%2FjijN8%3D) or download the [video source (SVG)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/add-project-page/97da417-20261208T181654Z/case-assets/cases/E06/output.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=Tvkm%2FRp2gLqdMQuknRo3PlxMZAg%3D) and open it in your browser.
+Separate keyframe rules control the butterfly's wingbeats, its body posture, and its drift across the flowers.
+Watch the [rendered video (MP4)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/03butterfly.mp4?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828377255&Signature=o%2FeM3t00emeu9j6%2BOZbBrISf4dY%3D) or download the [video source (SVG)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/03butterfly.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828377255&Signature=qHHVNVwdIcbkHFNaRsVI1IWa1Eg%3D) and open it in your browser.
 
 
-[![The swan’s keyframes, motion path, and corresponding CSS show how the code controls its movements and position.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/swan-keyframes.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=fsTN45KS2YsIypNJXUKzZ2EG3dM%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/swan-keyframes.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=JIygJveOX5VHYnyZ92o%2FSiDwQRk%3D)
+[![The butterfly’s keyframes, motion path, and corresponding CSS show how the code controls its movements and position.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/github-previews/Qwen-SVG-p14-keyframe-corridor-EN.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828377255&Signature=HLAKtLmd8X7o0bgw6SVbF3vuqyM%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/Qwen-SVG-p14-keyframe-corridor-EN.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828377255&Signature=sSFwaDzYk1ylAQvQYDn1mVNFGLw%3D)
 
 
 
