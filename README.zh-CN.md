@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  🏠 <a href="HOMEPAGE_URL">主页</a> &nbsp;|&nbsp;
-  📝 <a href="BLOG_URL">博客</a> &nbsp;|&nbsp;
-  📄 <a href="PAPER_URL">论文</a>
+  🏠 <a href="https://qwen.ai/blog?id=qwen-svg&show-html=home">主页</a> &nbsp;|&nbsp;
+  📝 <a href="https://qwen.ai/blog?id=qwen-svg">博客</a> &nbsp;|&nbsp;
+  📄 <a href="https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf">论文</a>
 </p>
 
 ## 概要
