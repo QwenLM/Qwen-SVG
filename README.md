@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  🏠 <a href="HOMEPAGE_URL">Homepage</a> &nbsp;|&nbsp;
-  📝 <a href="BLOG_URL">Blog</a> &nbsp;|&nbsp;
-  📄 <a href="PAPER_URL">Paper</a>
+  🏠 <a href="https://qwen.ai/blog?id=qwen-svg&show-html=home">Homepage</a> &nbsp;|&nbsp;
+  📝 <a href="https://qwen.ai/blog?id=qwen-svg">Blog</a> &nbsp;|&nbsp;
+  📄 <a href="https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf">Paper</a>
 </p>
 
 ## Overview
