@@ -82,10 +82,11 @@ JavaScript 解码器读取这些参数，合成各窗口的波形，再将相邻
 
 [![JavaScript 解码器读取音频代码，逐步合成频率成分并重建语音波形。](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/codeaudio-reconstruction.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=expF6PO2BFoiNpcrsfX4Ayi%2FRmQ%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-reconstruction.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=AOkzpNIRJx0TIrrGed9SoKQ0NzE%3D)
 
+> 在欢快跳跃的卡通配乐伴奏下，一个带有浓重鼻音的童声俏皮地念道：“统一代码表征，码出万形万声，提前祝大家二零二七新年快乐”。欢快的伴奏乐曲利落地收尾回落。
 
-案例一：[点击下载解码后的MP3](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/tmp/t2a01-t2a02-20261210T054837Z/T2A01.mp3?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828417717&Signature=Bwb4GCTwp0P21grEiqdvRrJ%2BEBk%3D)，或者[点击下载原始SVG](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/tmp/t2a01-t2a02-20261210T054837Z/T2A01-autoplay.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828417717&Signature=X5dZoxxu6NA6M%2BhGIIgMa1QL6ys%3D)。
+[点击下载解码后的MP3](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/tmp/shinchan-20261210T080258Z/%E8%9C%A1%E7%AC%94%E5%B0%8F%E6%96%B0.mp3?OSSAccessKeyId=LTAI5t9A9sgMbfwc31wizxYZ&Expires=1828425779&Signature=Jtdjvecn7KtlwJEdgrn%2B3JcicWY%3D)，或者[点击下载原始SVG](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/tmp/shinchan-20261210T080258Z/%E8%9C%A1%E7%AC%94%E5%B0%8F%E6%96%B0.svg?OSSAccessKeyId=LTAI5t9A9sgMbfwc31wizxYZ&Expires=1828425778&Signature=HG9Ke4drNmB0MXMUgFrHx368WFI%3D)。
 
-案例二：[点击下载解码后的MP3](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/tmp/t2a01-t2a02-20261210T054837Z/T2A02.mp3?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828417717&Signature=TsldEftGeWBVzzj%2BXVjVX%2BW9smE%3D)，或者[点击下载原始SVG](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/tmp/t2a01-t2a02-20261210T054837Z/T2A02-autoplay.svg?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828417717&Signature=ZLHA2K%2BPK%2BqZ8WXl4k%2F71PW8%2BKk%3D)。
+
 
 
 
