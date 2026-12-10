@@ -78,9 +78,6 @@ The JavaScript decoder reads these parameters, synthesizes a waveform for each w
 
 [![The JavaScript decoder reads the audio code and synthesizes the frequency components step by step to reconstruct the speech waveform.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T103039Z/codeaudio-reconstruction.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=expF6PO2BFoiNpcrsfX4Ayi%2FRmQ%3D)](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-reconstruction.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=AOkzpNIRJx0TIrrGed9SoKQ0NzE%3D)
 
-
-> 在欢快跳跃的卡通配乐伴奏下，一个带有浓重鼻音的童声俏皮地念道：“统一代码表征，码出万形万声，提前祝大家二零二七新年快乐”。欢快的伴奏乐曲利落地收尾回落。
-
 [Click to download the decoded MP3](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/tmp/shinchan-20261210T080258Z/%E8%9C%A1%E7%AC%94%E5%B0%8F%E6%96%B0.mp3?OSSAccessKeyId=LTAI5t9A9sgMbfwc31wizxYZ&Expires=1828425779&Signature=Jtdjvecn7KtlwJEdgrn%2B3JcicWY%3D)，or [Click to download SVG](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/tmp/shinchan-20261210T080258Z/%E8%9C%A1%E7%AC%94%E5%B0%8F%E6%96%B0.svg?OSSAccessKeyId=LTAI5t9A9sgMbfwc31wizxYZ&Expires=1828425778&Signature=HG9Ke4drNmB0MXMUgFrHx368WFI%3D)。
 
 
