@@ -11,7 +11,7 @@
 <p align="center">
   🏠 <a href="https://qwen.ai/blog?id=qwen-svg&show-html=home">主页</a> &nbsp;|&nbsp;
   📝 <a href="https://qwen.ai/blog?id=qwen-svg">博客</a> &nbsp;|&nbsp;
-  📄 <a href="https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf">论文</a>
+  📄 <a href="https://arxiv.org/abs/2612.15631">论文</a>
 </p>
 
 ## 概要
@@ -123,9 +123,12 @@ Qwen-SVG 的意义不止于尝试以纯代码统一生成视觉、语言与音�
 
 ```bibtex
 @misc{QwenSVG,
-  title  = {{Qwen-SVG}: Unified Vision-Language-Audio Generation via Pure Code Representation},
-  author = {Zhang, Zekai and Zhang, Yanran and Yin, Shengming and Yan, Kun and Xu, Xiao and Liu, Dayiheng and Zheng, Bo and Wu, Chenfei},
-  year   = {2026},
-  month  = dec
+      title  = {{Qwen-SVG}: Unified Vision-Language-Audio Generation via Pure Code Representation},
+      author = {Zhang, Zekai and Zhang, Yanran and Yin, Shengming and Yan, Kun and Xu, Xiao and Liu, Dayiheng and Zheng, Bo and Wu, Chenfei},
+      year={2026},
+      eprint={2612.15631},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.15631}, 
 }
 ```
