@@ -120,3 +120,7 @@ The expressive limits of SVG mean that Qwen-SVG cannot yet capture the full comp
   month  = dec
 }
 ```
+
+## Star History
+
+[![Qwen-SVG Star History](https://api.star-history.com/svg?repos=QwenLM/Qwen-SVG&type=Date)](https://www.star-history.com/#QwenLM/Qwen-SVG&Date)
